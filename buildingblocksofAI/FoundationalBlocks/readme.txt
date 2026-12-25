@@ -2,6 +2,21 @@
 
 #Syed, Awase Khirni 
 
+
+## Requirements
+
+- Python 3.10+ (tested on 3.12)
+- numpy, pandas, matplotlib, scikit-learn, scipy, PyYAML
+- **torch (CPU build)** — required only by `MATH-003`; optional everywhere
+  else: those modules guard the import and print "SKIPPED (torch
+  unavailable)" while still exiting 0.
+
+All datasets are synthetic (seed 42, documented in each module's section 4,
+CC0) or scikit-learn bundled datasets (BSD-3). No network access is needed.
+Tool-focused cards (git, virtual environments, shell, GPU, FP8, distributed
+training) run safe, offline educational simulations in temporary
+directories / CPU-only.
+
 ## 1.1 Mathematical & Programming Prerequisites (1–25)
 1. Python syntax, data structures, and control flow
 2. NumPy array operations and broadcasting
