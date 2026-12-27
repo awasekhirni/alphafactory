@@ -1,0 +1,5010 @@
+{
+  "metadata": {
+    "title": "1000 Machine Learning Algorithms Categorized",
+    "count": 1000,
+    "categories": 15,
+    "note": "Curated collection of ML algorithms, models, methods and variants used across AI, organized by domain."
+  },
+  "algorithms": [
+    {
+      "name": "ABOD",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Angle-based outlier detection"
+    },
+    {
+      "name": "AML-Detection-GNN",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Anti-money-laundering graph detection"
+    },
+    {
+      "name": "AnoGAN",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Anomaly-detection adversarial networks"
+    },
+    {
+      "name": "AnomalyCLIP",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Prompt-learned-zero-shot anomalies"
+    },
+    {
+      "name": "CAE-M",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Convolutional-autoencoder-mag anomalies"
+    },
+    {
+      "name": "CS-Flow",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Fully-convolutional-cross-scale-flow anomalies"
+    },
+    {
+      "name": "Data-Exfiltration-Detection",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Data-leak anomaly detection"
+    },
+    {
+      "name": "DDAD",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Dual-denoising-anomaly detection"
+    },
+    {
+      "name": "Deep SVDD",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Deep-one-class-classification anomaly detection"
+    },
+    {
+      "name": "Depth-Based-Outlier",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Data-depth anomaly ranking"
+    },
+    {
+      "name": "DeSTSeg",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Decoupling-structure-texture anomalies"
+    },
+    {
+      "name": "Deviation-Network",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Deviation-score anomaly ranking"
+    },
+    {
+      "name": "DREAM",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Diffusion-restoration-anomaly detection"
+    },
+    {
+      "name": "Drift-Detection-Method-Ensemble",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Ensembled drift detection"
+    },
+    {
+      "name": "DROCC",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Deep-robust-one-class classification"
+    },
+    {
+      "name": "EDDM-Drift",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Early-drift-detection-method"
+    },
+    {
+      "name": "EGBAD",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Efficient-GAN-based-anomaly detection"
+    },
+    {
+      "name": "Elliptic Envelope",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Robust-covariance outlier detection"
+    },
+    {
+      "name": "EncDec-AD",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Encoder-decoder anomaly detection"
+    },
+    {
+      "name": "Fake-Review-Detection",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Opinion-spam classification"
+    },
+    {
+      "name": "Federated-Intrusion-Detection",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Federated-network-anomaly detection"
+    },
+    {
+      "name": "FRAUDRE",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Fraud-detector-with-relation-aware-GNN"
+    },
+    {
+      "name": "Gemini-Graph-Fraud",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Heterogeneous-graph fraud detection"
+    },
+    {
+      "name": "GOAD",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Classification-outlier-adversarial network"
+    },
+    {
+      "name": "GraphSAGE-Fraud",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Inductive-GNN fraud detection"
+    },
+    {
+      "name": "GTAN",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Graph-transaction-aggregation-network fraud"
+    },
+    {
+      "name": "H2-FDetector",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Dual-heterogeneous-GNN fraud detection"
+    },
+    {
+      "name": "ICL-Anomaly",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "In-context-learning anomalies"
+    },
+    {
+      "name": "Intrusion-Detection-Deep-Autoencoder",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Deep-autoencoder network anomalies"
+    },
+    {
+      "name": "Intrusion-Detection-RF",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Network-intrusion random-forest"
+    },
+    {
+      "name": "Isolation Forest",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Tree-path-length anomaly detection"
+    },
+    {
+      "name": "LODA",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Lightweight-online detector of anomalies"
+    },
+    {
+      "name": "LogBERT",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "BERT-log anomaly detection"
+    },
+    {
+      "name": "LQF-Outlier",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Local-quantile-forest outliers"
+    },
+    {
+      "name": "LSCP",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Locally-selective combination of parallel outlier ensembles"
+    },
+    {
+      "name": "LSTM-Intrusion-Detection",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Recurrent-network intrusion detection"
+    },
+    {
+      "name": "MAD-GAN",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Multivariate-adversarial anomaly detection"
+    },
+    {
+      "name": "Malware-Classification-CNN",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Malware-image classification"
+    },
+    {
+      "name": "MemAE",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Memory-augmented autoencoder anomalies"
+    },
+    {
+      "name": "Micro-Cluster-Based-Outlier",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "CluStream micro-cluster anomalies"
+    },
+    {
+      "name": "NetMedic-Anomaly",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Network-behavioral-anomaly detection"
+    },
+    {
+      "name": "Page-Hinkley-Drift",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Cumulative-difference drift test"
+    },
+    {
+      "name": "PatchCore",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Patch-feature normalizing-flow anomaly"
+    },
+    {
+      "name": "Phishing-Detection-GNN",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Phishing link detection"
+    },
+    {
+      "name": "Player2Vec-Fraud",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Behavior-embedding fraud detection"
+    },
+    {
+      "name": "RCA-Anomaly",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Root-cause-analysis anomalies"
+    },
+    {
+      "name": "RD4AD",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Reverse-distillation anomaly detection"
+    },
+    {
+      "name": "RegAD",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Registration-based-anomaly detection"
+    },
+    {
+      "name": "Reverse-Distillation",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "One-class-teacher-student anomaly"
+    },
+    {
+      "name": "RioGNN",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Reinforced-interactive-GNN fraud"
+    },
+    {
+      "name": "Robust-PCA-Outlier",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Low-rank+sparse anomaly separation"
+    },
+    {
+      "name": "RS-Hash",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Randomized-subspace-hashing anomalies"
+    },
+    {
+      "name": "SCiForest",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Isolation-forest-with-axis-parallel+oblique"
+    },
+    {
+      "name": "SimpleNet",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Simple-feature-space anomaly detection"
+    },
+    {
+      "name": "Skip-GANomaly",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Skip-connected GANomaly"
+    },
+    {
+      "name": "SO-GAAL",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Single-objective GAAL anomaly detection"
+    },
+    {
+      "name": "Spectral-Outlier",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Eigen-decomposition anomaly scoring"
+    },
+    {
+      "name": "Spell-Log-Parsing",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Streaming-log-pattern parsing"
+    },
+    {
+      "name": "STOLP",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Streaming-top-lof outliers"
+    },
+    {
+      "name": "Streaming-Isolation-Forest",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Half-space-tree anomalies"
+    },
+    {
+      "name": "Sybil-Detection",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Sybil-account graph detection"
+    },
+    {
+      "name": "TranAD",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Transformer-adversarial anomaly detection"
+    },
+    {
+      "name": "Transaction-Anomaly-Seq",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Sequential-transaction anomaly detection"
+    },
+    {
+      "name": "UniAD",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Unified-transformer anomalies"
+    },
+    {
+      "name": "USAD",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "UnSupervised-anomaly-detection autoencoder"
+    },
+    {
+      "name": "XGBoost-Fraud",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Fraud gradient-boosted trees"
+    },
+    {
+      "name": "Zero-Day-Detection-Anomaly",
+      "category": "Anomaly & Fraud Detection",
+      "purpose": "Novel-attack anomaly detection"
+    },
+    {
+      "name": "AdaFace",
+      "category": "Computer Vision",
+      "purpose": "Adaptive-margin low-quality face recognition"
+    },
+    {
+      "name": "Age/Gender Estimation CNN",
+      "category": "Computer Vision",
+      "purpose": "Demographic attribute prediction"
+    },
+    {
+      "name": "AKAZE",
+      "category": "Computer Vision",
+      "purpose": "Accelerated KAZE features"
+    },
+    {
+      "name": "Anomaly Detection RD4AD",
+      "category": "Computer Vision",
+      "purpose": "Reverse-distillation anomaly detection"
+    },
+    {
+      "name": "ArcFace",
+      "category": "Computer Vision",
+      "purpose": "Additive-angular-margin face recognition"
+    },
+    {
+      "name": "BEVFormer",
+      "category": "Computer Vision",
+      "purpose": "Bird's-eye-view transformer 3D perception"
+    },
+    {
+      "name": "BRIEF Descriptor",
+      "category": "Computer Vision",
+      "purpose": "Binary robust independent features"
+    },
+    {
+      "name": "Building Segmentation",
+      "category": "Computer Vision",
+      "purpose": "Remote-sensing building extraction"
+    },
+    {
+      "name": "Camouflaged Object Segmentation",
+      "category": "Computer Vision",
+      "purpose": "Concealed-target segmentation"
+    },
+    {
+      "name": "Cell Instance Segmentation",
+      "category": "Computer Vision",
+      "purpose": "Microscopy-cell segmentation"
+    },
+    {
+      "name": "DaSiamRPN",
+      "category": "Computer Vision",
+      "purpose": "Distractor-aware Siamese tracking"
+    },
+    {
+      "name": "Depth Estimation MonoDepth",
+      "category": "Computer Vision",
+      "purpose": "Self-supervised monocular depth"
+    },
+    {
+      "name": "Embodied Question Answering",
+      "category": "Computer Vision",
+      "purpose": "Agent-based embodied QA"
+    },
+    {
+      "name": "Face Recognition Eigenfaces",
+      "category": "Computer Vision",
+      "purpose": "PCA-based face recognition"
+    },
+    {
+      "name": "Facial Landmark Detection",
+      "category": "Computer Vision",
+      "purpose": "Keypoint heatmap face alignment"
+    },
+    {
+      "name": "Fast Video Object Segmentation",
+      "category": "Computer Vision",
+      "purpose": "Real-time VOS"
+    },
+    {
+      "name": "Gabor Filter Bank",
+      "category": "Computer Vision",
+      "purpose": "Multi-orientation frequency texture features"
+    },
+    {
+      "name": "Glass Segmentation",
+      "category": "Computer Vision",
+      "purpose": "Transparent-surface segmentation"
+    },
+    {
+      "name": "Grounding DINO",
+      "category": "Computer Vision",
+      "purpose": "Text-box grounded detection"
+    },
+    {
+      "name": "Hand Landmark Detection",
+      "category": "Computer Vision",
+      "purpose": "21-point hand-pose estimation"
+    },
+    {
+      "name": "Handwriting Recognition",
+      "category": "Computer Vision",
+      "purpose": "Offline handwriting transcription"
+    },
+    {
+      "name": "HOG Descriptor",
+      "category": "Computer Vision",
+      "purpose": "Histogram-of-gradients feature detection"
+    },
+    {
+      "name": "Image Captioning Transformer",
+      "category": "Computer Vision",
+      "purpose": "Transformer image captioning"
+    },
+    {
+      "name": "Image Colorization",
+      "category": "Computer Vision",
+      "purpose": "Automatic grayscale colorization"
+    },
+    {
+      "name": "Image Denoising NLM",
+      "category": "Computer Vision",
+      "purpose": "Non-local-means denoising"
+    },
+    {
+      "name": "Image Harmonization",
+      "category": "Computer Vision",
+      "purpose": "Composite-image appearance matching"
+    },
+    {
+      "name": "Image Harmonization Deep",
+      "category": "Computer Vision",
+      "purpose": "Deep-composite harmonization"
+    },
+    {
+      "name": "Image Matting",
+      "category": "Computer Vision",
+      "purpose": "Accurate foreground-alpha estimation"
+    },
+    {
+      "name": "KeepTrack",
+      "category": "Computer Vision",
+      "purpose": "Long-term tracking with memory"
+    },
+    {
+      "name": "KLT Tracker",
+      "category": "Computer Vision",
+      "purpose": "Kanade-Lucas-Tomasi feature tracking"
+    },
+    {
+      "name": "Lane Detection Model",
+      "category": "Computer Vision",
+      "purpose": "Road-lane-marking detection"
+    },
+    {
+      "name": "LayoutLM",
+      "category": "Computer Vision",
+      "purpose": "Document-text-layout pretraining"
+    },
+    {
+      "name": "Lucas-Kanade Tracking",
+      "category": "Computer Vision",
+      "purpose": "Brightness-constancy optical flow"
+    },
+    {
+      "name": "Medical Image Segmentation nnU-Net",
+      "category": "Computer Vision",
+      "purpose": "Self-configuring biomedical segmentation"
+    },
+    {
+      "name": "MIL Tracker",
+      "category": "Computer Vision",
+      "purpose": "Multiple-instance learning tracking"
+    },
+    {
+      "name": "Mip-NeRF",
+      "category": "Computer Vision",
+      "purpose": "Anti-aliased multiscale NeRF"
+    },
+    {
+      "name": "MixFormer Tracker",
+      "category": "Computer Vision",
+      "purpose": "Mixed-attention transformer tracking"
+    },
+    {
+      "name": "MOSSE Tracker",
+      "category": "Computer Vision",
+      "purpose": "Minimum output sum of squared error"
+    },
+    {
+      "name": "MTCNN",
+      "category": "Computer Vision",
+      "purpose": "Multi-task cascaded face detection"
+    },
+    {
+      "name": "Neural Style Transfer AdaIN",
+      "category": "Computer Vision",
+      "purpose": "Adaptive-instance-normalization style"
+    },
+    {
+      "name": "Open-Vocabulary Segmentation",
+      "category": "Computer Vision",
+      "purpose": "Text-driven semantic segmentation"
+    },
+    {
+      "name": "ORB",
+      "category": "Computer Vision",
+      "purpose": "Oriented FAST rotated BRIEF features"
+    },
+    {
+      "name": "Pixel2Mesh",
+      "category": "Computer Vision",
+      "purpose": "Image-to-mesh generation"
+    },
+    {
+      "name": "Plenoxels",
+      "category": "Computer Vision",
+      "purpose": "Voxel-grid radiance fields"
+    },
+    {
+      "name": "PnP Solver",
+      "category": "Computer Vision",
+      "purpose": "Perspective-n-point pose estimation"
+    },
+    {
+      "name": "Point Transformer V2",
+      "category": "Computer Vision",
+      "purpose": "Grouped-vector-attention point transformer"
+    },
+    {
+      "name": "PointNet++ Segmentation",
+      "category": "Computer Vision",
+      "purpose": "Hierarchical point-cloud segmentation"
+    },
+    {
+      "name": "Pose Estimation HRNet",
+      "category": "Computer Vision",
+      "purpose": "High-resolution pose estimation"
+    },
+    {
+      "name": "Prewitt Edge Detector",
+      "category": "Computer Vision",
+      "purpose": "Kernel-gradient edge detection"
+    },
+    {
+      "name": "RANSAC Homography",
+      "category": "Computer Vision",
+      "purpose": "Robust projective-model fitting"
+    },
+    {
+      "name": "Reflection Removal",
+      "category": "Computer Vision",
+      "purpose": "Mirror-reflection separation"
+    },
+    {
+      "name": "Scene Text Detection EAST",
+      "category": "Computer Vision",
+      "purpose": "Efficient scene-text detector"
+    },
+    {
+      "name": "SiamFC Tracker",
+      "category": "Computer Vision",
+      "purpose": "Siamese fully-convolutional tracking"
+    },
+    {
+      "name": "Skeleton Action Recognition",
+      "category": "Computer Vision",
+      "purpose": "Graph-based skeletal action recognition"
+    },
+    {
+      "name": "SlowFast Network",
+      "category": "Computer Vision",
+      "purpose": "Slow-fast pathway video recognition"
+    },
+    {
+      "name": "SMPL Fitting",
+      "category": "Computer Vision",
+      "purpose": "Parametric-body-model pose/shape fitting"
+    },
+    {
+      "name": "Stereo Depth Estimation",
+      "category": "Computer Vision",
+      "purpose": "Disparity-matching depth estimation"
+    },
+    {
+      "name": "Structure from Motion",
+      "category": "Computer Vision",
+      "purpose": "Multi-view 3D reconstruction"
+    },
+    {
+      "name": "Super-Resolution Real-ESRGAN",
+      "category": "Computer Vision",
+      "purpose": "Practical degradation-robust SR"
+    },
+    {
+      "name": "Super-Resolution SRGAN",
+      "category": "Computer Vision",
+      "purpose": "Adversarial super-resolution"
+    },
+    {
+      "name": "Template Matching",
+      "category": "Computer Vision",
+      "purpose": "Normalized cross-correlation detection"
+    },
+    {
+      "name": "Text-to-3D Generation",
+      "category": "Computer Vision",
+      "purpose": "Text-driven 3D asset synthesis"
+    },
+    {
+      "name": "TRN",
+      "category": "Computer Vision",
+      "purpose": "Temporal relation networks"
+    },
+    {
+      "name": "TrOCR",
+      "category": "Computer Vision",
+      "purpose": "Transformer OCR"
+    },
+    {
+      "name": "Vehicle Re-Identification",
+      "category": "Computer Vision",
+      "purpose": "Cross-camera vehicle matching"
+    },
+    {
+      "name": "Video Swin Transformer",
+      "category": "Computer Vision",
+      "purpose": "Hierarchical video transformer"
+    },
+    {
+      "name": "Visual Question Answering LXMERT",
+      "category": "Computer Vision",
+      "purpose": "Cross-modal transformer VQA"
+    },
+    {
+      "name": "3D U-Net",
+      "category": "Deep Learning Architectures",
+      "purpose": "Volumetric encoder-decoder segmentation"
+    },
+    {
+      "name": "APPNP",
+      "category": "Deep Learning Architectures",
+      "purpose": "Personalized pagerank propagation GNN"
+    },
+    {
+      "name": "AttnGAN",
+      "category": "Deep Learning Architectures",
+      "purpose": "Attentional text-to-image GAN"
+    },
+    {
+      "name": "AutoAugment",
+      "category": "Deep Learning Architectures",
+      "purpose": "Searched augmentation policy"
+    },
+    {
+      "name": "Balanced Active Learning",
+      "category": "Deep Learning Architectures",
+      "purpose": "Class-balanced querying"
+    },
+    {
+      "name": "BALD",
+      "category": "Deep Learning Architectures",
+      "purpose": "Bayesian active learning disagreement"
+    },
+    {
+      "name": "BART",
+      "category": "Deep Learning Architectures",
+      "purpose": "Denoising seq2seq transformer"
+    },
+    {
+      "name": "BEGAN",
+      "category": "Deep Learning Architectures",
+      "purpose": "Boundary equilibrium GAN"
+    },
+    {
+      "name": "BERT",
+      "category": "Deep Learning Architectures",
+      "purpose": "Bidirectional transformer pretraining"
+    },
+    {
+      "name": "Bidirectional GRU",
+      "category": "Deep Learning Architectures",
+      "purpose": "Two-direction GRU encoding"
+    },
+    {
+      "name": "BitFit",
+      "category": "Deep Learning Architectures",
+      "purpose": "Bias-only fine-tuning"
+    },
+    {
+      "name": "BLIP-2",
+      "category": "Deep Learning Architectures",
+      "purpose": "Frozen LLM vision-language model"
+    },
+    {
+      "name": "BLOOM",
+      "category": "Deep Learning Architectures",
+      "purpose": "Multilingual large language model"
+    },
+    {
+      "name": "BYOL",
+      "category": "Deep Learning Architectures",
+      "purpose": "Bootstrap-your-own-latent self-supervision"
+    },
+    {
+      "name": "ChemVAE",
+      "category": "Deep Learning Architectures",
+      "purpose": "Chemical variational autoencoder"
+    },
+    {
+      "name": "CompGCN",
+      "category": "Deep Learning Architectures",
+      "purpose": "Composition-based knowledge GCN"
+    },
+    {
+      "name": "DeepLabv3+",
+      "category": "Deep Learning Architectures",
+      "purpose": "Encoder-decoder atrous segmentation"
+    },
+    {
+      "name": "DN-DETR",
+      "category": "Deep Learning Architectures",
+      "purpose": "Denoising training for DETR"
+    },
+    {
+      "name": "Dynamic Quantization",
+      "category": "Deep Learning Architectures",
+      "purpose": "Runtime-only integer quantization"
+    },
+    {
+      "name": "EfficientDet",
+      "category": "Deep Learning Architectures",
+      "purpose": "Scaled efficient object detection"
+    },
+    {
+      "name": "ERNIE",
+      "category": "Deep Learning Architectures",
+      "purpose": "Knowledge-enhanced Chinese BERT"
+    },
+    {
+      "name": "FastSpeech",
+      "category": "Deep Learning Architectures",
+      "purpose": "Fast parallel text-to-speech"
+    },
+    {
+      "name": "FedRep",
+      "category": "Deep Learning Architectures",
+      "purpose": "Representation+head personalized federation"
+    },
+    {
+      "name": "FedYogi",
+      "category": "Deep Learning Architectures",
+      "purpose": "Yogi federated optimizer"
+    },
+    {
+      "name": "FitNets",
+      "category": "Deep Learning Architectures",
+      "purpose": "Intermediate-hint layer distillation"
+    },
+    {
+      "name": "Flow Matching",
+      "category": "Deep Learning Architectures",
+      "purpose": "Continuous normalizing flow training"
+    },
+    {
+      "name": "GhostNet",
+      "category": "Deep Learning Architectures",
+      "purpose": "Ghost feature-map efficient CNN"
+    },
+    {
+      "name": "GraphGPS",
+      "category": "Deep Learning Architectures",
+      "purpose": "Hybrid message-passing + attention GNN"
+    },
+    {
+      "name": "GraphSAGE",
+      "category": "Deep Learning Architectures",
+      "purpose": "Inductive neighbor-sampled GNN"
+    },
+    {
+      "name": "HuBERT",
+      "category": "Deep Learning Architectures",
+      "purpose": "Hidden-unit BERT for speech"
+    },
+    {
+      "name": "Hyperband",
+      "category": "Deep Learning Architectures",
+      "purpose": "Successive-halving hyperparameter bandit"
+    },
+    {
+      "name": "Hyperopt TPE",
+      "category": "Deep Learning Architectures",
+      "purpose": "TPE distributed hyperparameter search"
+    },
+    {
+      "name": "ImageBind",
+      "category": "Deep Learning Architectures",
+      "purpose": "Six-modality joint embedding"
+    },
+    {
+      "name": "Imagen Video",
+      "category": "Deep Learning Architectures",
+      "purpose": "Cascaded diffusion video generation"
+    },
+    {
+      "name": "Inception-ResNet",
+      "category": "Deep Learning Architectures",
+      "purpose": "Hybrid inception residual blocks"
+    },
+    {
+      "name": "Informer",
+      "category": "Deep Learning Architectures",
+      "purpose": "ProbSparse long-sequence forecasting"
+    },
+    {
+      "name": "Knowledge Distillation",
+      "category": "Deep Learning Architectures",
+      "purpose": "Teacher-student compression"
+    },
+    {
+      "name": "Knowledge Distillation for Quantization",
+      "category": "Deep Learning Architectures",
+      "purpose": "Quantized student-teacher training"
+    },
+    {
+      "name": "Linformer",
+      "category": "Deep Learning Architectures",
+      "purpose": "Linear-complexity self-attention"
+    },
+    {
+      "name": "Lottery Ticket Hypothesis Pruning",
+      "category": "Deep Learning Architectures",
+      "purpose": "Winning subnetwork retraining"
+    },
+    {
+      "name": "MAE",
+      "category": "Deep Learning Architectures",
+      "purpose": "Masked autoencoder visual pretraining"
+    },
+    {
+      "name": "Mask2Former",
+      "category": "Deep Learning Architectures",
+      "purpose": "Universal mask-classification segmentation"
+    },
+    {
+      "name": "Midjourney Diffusion Model",
+      "category": "Deep Learning Architectures",
+      "purpose": "Aesthetic image generation diffusion"
+    },
+    {
+      "name": "MinCutPool",
+      "category": "Deep Learning Architectures",
+      "purpose": "MinCut-based dense graph pooling"
+    },
+    {
+      "name": "MLP-Mixer",
+      "category": "Deep Learning Architectures",
+      "purpose": "Token/channel MLP mixing architecture"
+    },
+    {
+      "name": "NASNet",
+      "category": "Deep Learning Architectures",
+      "purpose": "Neural architecture search network"
+    },
+    {
+      "name": "NLinear",
+      "category": "Deep Learning Architectures",
+      "purpose": "RevIN-affine linear forecaster"
+    },
+    {
+      "name": "Noisy Student",
+      "category": "Deep Learning Architectures",
+      "purpose": "Self-training with noise injection"
+    },
+    {
+      "name": "PANet",
+      "category": "Deep Learning Architectures",
+      "purpose": "Path aggregation network for detection"
+    },
+    {
+      "name": "Perceptron Neural Network",
+      "category": "Deep Learning Architectures",
+      "purpose": "Single-layer neural classifier"
+    },
+    {
+      "name": "PI-Model",
+      "category": "Deep Learning Architectures",
+      "purpose": "Perturbation-invariance consistency"
+    },
+    {
+      "name": "PointNet++",
+      "category": "Deep Learning Architectures",
+      "purpose": "Hierarchical point cloud network"
+    },
+    {
+      "name": "PV-RCNN",
+      "category": "Deep Learning Architectures",
+      "purpose": "Point-voxel feature set abstraction"
+    },
+    {
+      "name": "QLoRA",
+      "category": "Deep Learning Architectures",
+      "purpose": "Quantized low-rank adaptation"
+    },
+    {
+      "name": "Qwen",
+      "category": "Deep Learning Architectures",
+      "purpose": "Alibaba open LLM family"
+    },
+    {
+      "name": "R-CNN",
+      "category": "Deep Learning Architectures",
+      "purpose": "Region-CNN for object detection"
+    },
+    {
+      "name": "SAGAN",
+      "category": "Deep Learning Architectures",
+      "purpose": "Self-attention GAN"
+    },
+    {
+      "name": "SE(3)-Transformer",
+      "category": "Deep Learning Architectures",
+      "purpose": "Steerable equivariant attention"
+    },
+    {
+      "name": "Secure Aggregation",
+      "category": "Deep Learning Architectures",
+      "purpose": "Cryptographic federated sum protocol"
+    },
+    {
+      "name": "SphereNet",
+      "category": "Deep Learning Architectures",
+      "purpose": "Spherical message passing 3D GNN"
+    },
+    {
+      "name": "SplitNN",
+      "category": "Deep Learning Architectures",
+      "purpose": "Vertically split neural training"
+    },
+    {
+      "name": "Unitary Evolution RNN",
+      "category": "Deep Learning Architectures",
+      "purpose": "Norm-preserving recurrent dynamics"
+    },
+    {
+      "name": "WaveGlow",
+      "category": "Deep Learning Architectures",
+      "purpose": "Flow-based vocoder synthesis"
+    },
+    {
+      "name": "WaveNet",
+      "category": "Deep Learning Architectures",
+      "purpose": "Dilated convolutional audio generator"
+    },
+    {
+      "name": "XLNet",
+      "category": "Deep Learning Architectures",
+      "purpose": "Permutation language modeling"
+    },
+    {
+      "name": "YOLOv3",
+      "category": "Deep Learning Architectures",
+      "purpose": "Multi-scale single-shot detector"
+    },
+    {
+      "name": "YOLOv8",
+      "category": "Deep Learning Architectures",
+      "purpose": "Anchor-free multi-task YOLO"
+    },
+    {
+      "name": "Alternating Least Squares NMF",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "ALS-based NMF"
+    },
+    {
+      "name": "Asymmetric SVD",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Factorization for implicit feedback"
+    },
+    {
+      "name": "Bayesian PCA",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Automatic dimensionality selection PCA"
+    },
+    {
+      "name": "Bayesian Probabilistic Matrix Factorization",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Bayesian PMF with MCMC"
+    },
+    {
+      "name": "Beta-VAE",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Disentangled VAE via KL weighting"
+    },
+    {
+      "name": "Binary Matrix Factorization",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Boolean-constrained factorization"
+    },
+    {
+      "name": "Bloom Filter Embedding",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Probabilistic feature mapping"
+    },
+    {
+      "name": "Canonical Correlation Analysis",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Maximizes cross-view correlation"
+    },
+    {
+      "name": "Compressive Sensing",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Sparse signal recovery from few measurements"
+    },
+    {
+      "name": "Contractive Autoencoder",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Frobenius-penalized encoder Jacobian"
+    },
+    {
+      "name": "Convex NMF",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Convex-hull relaxed NMF"
+    },
+    {
+      "name": "Convolutional Sparse Coding",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Shift-invariant sparse decomposition"
+    },
+    {
+      "name": "CoSaMP",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Compressive sampling matching pursuit"
+    },
+    {
+      "name": "Count-Min Sketch Feature Compression",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Frequency-based feature sketch"
+    },
+    {
+      "name": "CUR Decomposition",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Column-row interpolative factorization"
+    },
+    {
+      "name": "Deep Belief Network",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Stacked RBM generative model"
+    },
+    {
+      "name": "Deep CCA",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Deep neural CCA"
+    },
+    {
+      "name": "Denoising Autoencoder",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Robust features via corrupted inputs"
+    },
+    {
+      "name": "Denoising Score Matching",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Learns noise-robust score functions"
+    },
+    {
+      "name": "Dual Graph Regularized NMF",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Feature+data graph NMF"
+    },
+    {
+      "name": "Elastic Embedding",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Scalable large-scale graph embedding"
+    },
+    {
+      "name": "Elastic SNE",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Momentum-accelerated SNE"
+    },
+    {
+      "name": "Exponential Family PCA",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Generalized linear latent model"
+    },
+    {
+      "name": "FISTA",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Fast iterative shrinkage-thresholding"
+    },
+    {
+      "name": "FIt-SNE",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "FFT-interpolated fast t-SNE"
+    },
+    {
+      "name": "Gaussian Random Projection",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "JL Gaussian sketching"
+    },
+    {
+      "name": "Independent Component Analysis",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Separates statistically independent sources"
+    },
+    {
+      "name": "Inductive Matrix Completion",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Feature-guided completion"
+    },
+    {
+      "name": "Information-Theoretic Metric Learning",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Log-det metric learning"
+    },
+    {
+      "name": "JADE",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Joint approximate diagonalization ICA"
+    },
+    {
+      "name": "JIVE",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Joint and individual variation explained"
+    },
+    {
+      "name": "Kernel ICA",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Nonlinear ICA in feature space"
+    },
+    {
+      "name": "Laplacian Eigenmaps",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Graph-Laplacian preserving embedding"
+    },
+    {
+      "name": "LARS for Sparse Recovery",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Least angle regression for lasso path"
+    },
+    {
+      "name": "Locally Linear Embedding",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Neighbor-weight-preserving embedding"
+    },
+    {
+      "name": "Max-margin Matrix Factorization",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "SVM-style matrix completion"
+    },
+    {
+      "name": "Maximum Margin Criterion",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Max-margin supervised projection"
+    },
+    {
+      "name": "Mixed Membership Factor Model",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Partial-membership latent factors"
+    },
+    {
+      "name": "Mukherjee ICA",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Densitometric manifold ICA"
+    },
+    {
+      "name": "Multi-View CCA",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Multi-view correlation embedding"
+    },
+    {
+      "name": "NCVis",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Noise-contrastive visualization embedding"
+    },
+    {
+      "name": "Neighborhood Preserving Embedding",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "LLE with out-of-sample extension"
+    },
+    {
+      "name": "Non-circular Complex ICA",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Properness-aware complex ICA"
+    },
+    {
+      "name": "Non-negative Least Squares Embedding",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Parts-based linear codes"
+    },
+    {
+      "name": "Non-negative Matrix Factorization",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Parts-based nonnegative decomposition"
+    },
+    {
+      "name": "Nonnegative Tensor Factorization",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Multilinear nonnegative decomposition"
+    },
+    {
+      "name": "Ordinal NMF",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Rank-constrained ordinal decomposition"
+    },
+    {
+      "name": "Orthogonal Matching Pursuit (OMP)",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Greedy sparse recovery with re-orthogonalization"
+    },
+    {
+      "name": "Orthogonal Neighborhood Preserving Projection",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Orthogonal variant of NPP"
+    },
+    {
+      "name": "PCA via EM",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "EM algorithm for probabilistic PCA"
+    },
+    {
+      "name": "PLS-SVD",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "SVD-based partial least squares"
+    },
+    {
+      "name": "Principal Component Analysis",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Orthogonal projection to max-variance subspace"
+    },
+    {
+      "name": "Random Projection",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Johnson-Lindenstrauss dimensionality reduction"
+    },
+    {
+      "name": "Randomized PCA",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Fast approximate PCA via random projections"
+    },
+    {
+      "name": "Rate-Distortion Autoencoder",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Information-bottleneck autoencoder"
+    },
+    {
+      "name": "Reduced-Rank Regression Embedding",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Low-rank cross-mapping embedding"
+    },
+    {
+      "name": "Robust NMF",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Outlier-resistant NMF via L21 norm"
+    },
+    {
+      "name": "Sigmoid Belief Network",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Binary latent deep belief net"
+    },
+    {
+      "name": "Similarity Learning via Siamese Networks",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Deep metric embedding"
+    },
+    {
+      "name": "Sparse PCA",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "PCA with sparse loadings"
+    },
+    {
+      "name": "Topographic ICA",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Topographic source modeling"
+    },
+    {
+      "name": "TriMap",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Triplet-based manifold embedding"
+    },
+    {
+      "name": "Tucker Decomposition",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Multilinear SVD generalization"
+    },
+    {
+      "name": "UMAP",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Uniform manifold approximation embedding"
+    },
+    {
+      "name": "Uncorrelated LDA",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Decorrelated supervised projection"
+    },
+    {
+      "name": "Unsupervised Dictionary Learning",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Sparse codebook learning"
+    },
+    {
+      "name": "Variational Information Bottleneck",
+      "category": "Dimensionality Reduction & Feature Learning",
+      "purpose": "Stochastic IB objective"
+    },
+    {
+      "name": "AAL few-shot",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Adversarial-unsupervised meta-learning"
+    },
+    {
+      "name": "AFHN",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Adaptive-fusion-hypernetwork few-shot"
+    },
+    {
+      "name": "Auto-PyTorch Tabular",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Tabular-neural AutoML"
+    },
+    {
+      "name": "AutoCross",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Automatic-cross-feature search"
+    },
+    {
+      "name": "AutoDeepLab",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Direct-NAS segmentation"
+    },
+    {
+      "name": "AutoFeat-Automated",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Symbolic-feature-construction automation"
+    },
+    {
+      "name": "Autofeat-Linear",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Linear-model feature construction"
+    },
+    {
+      "name": "autogluon-forecast",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "GluonTS-AutoML forecasting"
+    },
+    {
+      "name": "AutoGluon-Multimodal",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Automated-multimodal deep learning"
+    },
+    {
+      "name": "AutoGluon-Tabular",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Automated-tabular ensembling stack"
+    },
+    {
+      "name": "AutoTS",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Automated-time-series library"
+    },
+    {
+      "name": "Azure-AutoML",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Microsoft-AutoML cloud"
+    },
+    {
+      "name": "BigNAS-OneShot",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Train-once NAS"
+    },
+    {
+      "name": "CNAPS",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Conditional-neural-adaptive-processes few-shot"
+    },
+    {
+      "name": "Cognito-Features",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Temporal-window feature automation"
+    },
+    {
+      "name": "Context-Adaptation Hypernetworks",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Context-conditioned hypernetworks"
+    },
+    {
+      "name": "DARTS-Continuous",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Continuous-relaxation NAS"
+    },
+    {
+      "name": "DataRobot-AutoML",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Enterprise-AutoML platform"
+    },
+    {
+      "name": "DeepBDC",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Brownian-distance-covariance few-shot"
+    },
+    {
+      "name": "DiffFSL",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Diffusion few-shot learning"
+    },
+    {
+      "name": "Evolved-Transformer",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Evolutionary-searched transformer"
+    },
+    {
+      "name": "FairNAS",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Fair-supernet NAS"
+    },
+    {
+      "name": "FeatureTools-DFS",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Deep-feature-synthesis automation"
+    },
+    {
+      "name": "FLAML",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Fast-lightweight-AutoML library"
+    },
+    {
+      "name": "GDAS",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Gradient-based-architecture-search sampling"
+    },
+    {
+      "name": "Gist-Net",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Gradient-interpretation meta-learning"
+    },
+    {
+      "name": "Gradient-Surgery-Meta",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Gradient-vaccine meta-learning"
+    },
+    {
+      "name": "H2O AutoML",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Gradient-boosting-stacked AutoML"
+    },
+    {
+      "name": "La-MCTS",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Latent-action-MCTS NAS"
+    },
+    {
+      "name": "Learning-to-Learn-by-Gradient-Descent",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "L2L-by-GD optimizer meta"
+    },
+    {
+      "name": "LEO",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Latent-embedding optimization"
+    },
+    {
+      "name": "LightAutoML",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Tabular-NLP AutoML framework"
+    },
+    {
+      "name": "LST few-shot",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Learning-to-self-train few-shot"
+    },
+    {
+      "name": "MAML",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Gradient-based meta-learning"
+    },
+    {
+      "name": "Matching Networks",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Attention-based one-shot learning"
+    },
+    {
+      "name": "Meta-Baseline",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Baseline-with-meta-training few-shot"
+    },
+    {
+      "name": "Meta-Curvature",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Curvature-aware meta-learning"
+    },
+    {
+      "name": "Meta-Learner LSTM",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "LSTM-based optimizer meta-learning"
+    },
+    {
+      "name": "Meta-MaxUp",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Adversarial-perturbation meta-learning"
+    },
+    {
+      "name": "Meta-Multi-Task-Learning",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Meta-learned multi-task weighting"
+    },
+    {
+      "name": "Meta-NAS",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Meta-learned-neural-architecture-search"
+    },
+    {
+      "name": "Meta-PN",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Prototypical-network-meta label propagation"
+    },
+    {
+      "name": "Meta-SGD",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Meta-learned per-parameter learning rates"
+    },
+    {
+      "name": "MetaInit-CNN",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Convolutional-initialization meta"
+    },
+    {
+      "name": "MetaOpt-SVM",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "SVM-base-learner meta-learning"
+    },
+    {
+      "name": "MetaOptNet",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Meta-learning convex-base learners"
+    },
+    {
+      "name": "MetaSim",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Similarity-based-meta-learning"
+    },
+    {
+      "name": "MLBox",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Drift-robust-AutoML box"
+    },
+    {
+      "name": "MnasFPN",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Mobile-NAS FPN detection"
+    },
+    {
+      "name": "MNasNet",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Multi-objective-mobile NAS"
+    },
+    {
+      "name": "Neural Optimizer Search",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Reinforcement-learned optimizer search"
+    },
+    {
+      "name": "NeuralProphet",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Neural-hybrid automated forecasting"
+    },
+    {
+      "name": "NTK-NAS",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Neural-tangent-kernel NAS"
+    },
+    {
+      "name": "PC-DARTS-++",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Edge-normalization PC-DARTS"
+    },
+    {
+      "name": "Prototypical-Contrastive-Learning",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Unsupervised prototypical contrastive meta"
+    },
+    {
+      "name": "ProxylessNAS",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Hardware-aware-direct NAS"
+    },
+    {
+      "name": "Safe-Feature-Auto",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Leakage-safe feature automation"
+    },
+    {
+      "name": "SNAIL",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Simple-neural-attentive-learner sequence meta"
+    },
+    {
+      "name": "SPOS-Segmentation",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Single-path-one-shot segmentation NAS"
+    },
+    {
+      "name": "TeNAS",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Topology-evolution NAS"
+    },
+    {
+      "name": "TPN",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Transductive-propagation few-shot network"
+    },
+    {
+      "name": "Transfer-Bayesian-Optimization",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Transferred-GP-surrogate optimization"
+    },
+    {
+      "name": "Turi-Create-AutoML",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Apple-transfer-learning AutoML"
+    },
+    {
+      "name": "URL few-shot",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Unified-representation few-shot learning"
+    },
+    {
+      "name": "Warm-Start-Bayesian-Optimization",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Meta-learned BO initialization"
+    },
+    {
+      "name": "Warping few-shot",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Spatial-warping few-shot learning"
+    },
+    {
+      "name": "Zen-NAS",
+      "category": "Meta-Learning & AutoML",
+      "purpose": "Zen-score zero-cost NAS"
+    },
+    {
+      "name": "AdaRank",
+      "category": "Natural Language Processing",
+      "purpose": "Adaptive listwise ranking"
+    },
+    {
+      "name": "AutoGPT Agent Loop",
+      "category": "Natural Language Processing",
+      "purpose": "Autonomous tool-use agent iteration"
+    },
+    {
+      "name": "Automatic Keyword Extraction RAKE",
+      "category": "Natural Language Processing",
+      "purpose": "Rapid keyword extraction"
+    },
+    {
+      "name": "Back-Translation Augmentation",
+      "category": "Natural Language Processing",
+      "purpose": "Round-trip translated text augmentation"
+    },
+    {
+      "name": "Beam Search Decoding",
+      "category": "Natural Language Processing",
+      "purpose": "Heuristic sequence decoding"
+    },
+    {
+      "name": "Chart RNN Parser",
+      "category": "Natural Language Processing",
+      "purpose": "Recurrent neural chart parsing"
+    },
+    {
+      "name": "CKY Parser",
+      "category": "Natural Language Processing",
+      "purpose": "Cubic-time constituency parsing"
+    },
+    {
+      "name": "Code Generation Codex",
+      "category": "Natural Language Processing",
+      "purpose": "Natural-language code completion"
+    },
+    {
+      "name": "ColBERT",
+      "category": "Natural Language Processing",
+      "purpose": "Late-interaction neural retrieval"
+    },
+    {
+      "name": "Commit Message Generation",
+      "category": "Natural Language Processing",
+      "purpose": "Change-description generation"
+    },
+    {
+      "name": "CRF Sequence Labeler",
+      "category": "Natural Language Processing",
+      "purpose": "Structured prediction sequence tagging"
+    },
+    {
+      "name": "Dependency Parsing Neural",
+      "category": "Natural Language Processing",
+      "purpose": "Graph-based dependency parsing"
+    },
+    {
+      "name": "Dialogue State Tracking",
+      "category": "Natural Language Processing",
+      "purpose": "Belief-state dialog modeling"
+    },
+    {
+      "name": "Discourse Parsing",
+      "category": "Natural Language Processing",
+      "purpose": "Rhetorical-structure parsing"
+    },
+    {
+      "name": "Duplicate Question Detection",
+      "category": "Natural Language Processing",
+      "purpose": "Quora-pair paraphrase classification"
+    },
+    {
+      "name": "ELMo",
+      "category": "Natural Language Processing",
+      "purpose": "Deep contextualized word representations"
+    },
+    {
+      "name": "Good-Turing Smoothing",
+      "category": "Natural Language Processing",
+      "purpose": "Frequency-of-frequency estimation"
+    },
+    {
+      "name": "Guided LDA",
+      "category": "Natural Language Processing",
+      "purpose": "Seed-guided topic modeling"
+    },
+    {
+      "name": "Hate Speech Detector",
+      "category": "Natural Language Processing",
+      "purpose": "Abusive-language classification"
+    },
+    {
+      "name": "IBM Model 2",
+      "category": "Natural Language Processing",
+      "purpose": "Position-aware alignment model"
+    },
+    {
+      "name": "IBM Model 5",
+      "category": "Natural Language Processing",
+      "purpose": "Deficiency-fixed translation model"
+    },
+    {
+      "name": "Kim CNN",
+      "category": "Natural Language Processing",
+      "purpose": "Multi-width CNN text classification"
+    },
+    {
+      "name": "LambdaMART",
+      "category": "Natural Language Processing",
+      "purpose": "Listwise boosted-tree ranking"
+    },
+    {
+      "name": "LASER",
+      "category": "Natural Language Processing",
+      "purpose": "Multilingual sentence embeddings"
+    },
+    {
+      "name": "Latent Semantic Analysis",
+      "category": "Natural Language Processing",
+      "purpose": "SVD topic-document representation"
+    },
+    {
+      "name": "Long-Document Classification",
+      "category": "Natural Language Processing",
+      "purpose": "Extended-context document modeling"
+    },
+    {
+      "name": "LSTM Language Model",
+      "category": "Natural Language Processing",
+      "purpose": "Long-range recurrent LM"
+    },
+    {
+      "name": "Machine Comprehension BiDAF",
+      "category": "Natural Language Processing",
+      "purpose": "Bidirectional attention-flow reading"
+    },
+    {
+      "name": "MonoT5",
+      "category": "Natural Language Processing",
+      "purpose": "T5 pointwise re-ranking"
+    },
+    {
+      "name": "MST Parser",
+      "category": "Natural Language Processing",
+      "purpose": "Maximum-spanning-tree dependency parsing"
+    },
+    {
+      "name": "Multilingual Sentiment Analysis",
+      "category": "Natural Language Processing",
+      "purpose": "Cross-lingual polarity detection"
+    },
+    {
+      "name": "Named Entity Recognition CRF",
+      "category": "Natural Language Processing",
+      "purpose": "Structured entity extraction"
+    },
+    {
+      "name": "Natural Language Inference",
+      "category": "Natural Language Processing",
+      "purpose": "Premise-hypothesis entailment judgment"
+    },
+    {
+      "name": "Non-negative Matrix Factorization Topics",
+      "category": "Natural Language Processing",
+      "purpose": "NMF-based topic discovery"
+    },
+    {
+      "name": "Nucleus Sampling",
+      "category": "Natural Language Processing",
+      "purpose": "Top-p probabilistic decoding"
+    },
+    {
+      "name": "Open Information Extraction",
+      "category": "Natural Language Processing",
+      "purpose": "Unsupervised relation discovery"
+    },
+    {
+      "name": "Perceptron Tagger",
+      "category": "Natural Language Processing",
+      "purpose": "Averaged-perceptron POS tagging"
+    },
+    {
+      "name": "Permuted Language Model",
+      "category": "Natural Language Processing",
+      "purpose": "XLNet-style permutation LM"
+    },
+    {
+      "name": "Persona-Based Dialogue",
+      "category": "Natural Language Processing",
+      "purpose": "Speaker-profile conversation modeling"
+    },
+    {
+      "name": "Pointer-Generator Network",
+      "category": "Natural Language Processing",
+      "purpose": "Copy-mechanism summarization"
+    },
+    {
+      "name": "Prompt-Based Fine-Tuning",
+      "category": "Natural Language Processing",
+      "purpose": "Instruction-format LM adaptation"
+    },
+    {
+      "name": "Query Likelihood Model",
+      "category": "Natural Language Processing",
+      "purpose": "Document-likelihood retrieval"
+    },
+    {
+      "name": "Question Answering Reader",
+      "category": "Natural Language Processing",
+      "purpose": "Span-extraction reading comprehension"
+    },
+    {
+      "name": "RAG Sequence",
+      "category": "Natural Language Processing",
+      "purpose": "Retrieval+generation QA model"
+    },
+    {
+      "name": "Retrieval-Based Chatbot",
+      "category": "Natural Language Processing",
+      "purpose": "Response-retrieval dialogue"
+    },
+    {
+      "name": "Sarcasm Detection Model",
+      "category": "Natural Language Processing",
+      "purpose": "Contextual irony identification"
+    },
+    {
+      "name": "Self-Consistency Decoding",
+      "category": "Natural Language Processing",
+      "purpose": "Majority-vote reasoning generation"
+    },
+    {
+      "name": "Semantic Role Labeling",
+      "category": "Natural Language Processing",
+      "purpose": "Predicate-argument structure labeling"
+    },
+    {
+      "name": "Sent2Vec",
+      "category": "Natural Language Processing",
+      "purpose": "Unsupervised sentence embeddings"
+    },
+    {
+      "name": "Sentence Transformer Reranker",
+      "category": "Natural Language Processing",
+      "purpose": "Bi-encoder re-ranking"
+    },
+    {
+      "name": "Shift-Reduce Parser",
+      "category": "Natural Language Processing",
+      "purpose": "Transition-based dependency parsing"
+    },
+    {
+      "name": "Stanza NER",
+      "category": "Natural Language Processing",
+      "purpose": "Neural multilingual NER"
+    },
+    {
+      "name": "StarCoder LLM",
+      "category": "Natural Language Processing",
+      "purpose": "Open large code model"
+    },
+    {
+      "name": "Stupid Backoff",
+      "category": "Natural Language Processing",
+      "purpose": "Simplified large-corpus back-off"
+    },
+    {
+      "name": "SumBasic",
+      "category": "Natural Language Processing",
+      "purpose": "Frequency-based extractive summarization"
+    },
+    {
+      "name": "Test Case Generation",
+      "category": "Natural Language Processing",
+      "purpose": "Unit-test synthesis"
+    },
+    {
+      "name": "Text Classification SVM",
+      "category": "Natural Language Processing",
+      "purpose": "Margin-based text categorization"
+    },
+    {
+      "name": "Text Summarization Abstractive",
+      "category": "Natural Language Processing",
+      "purpose": "Generative summarization"
+    },
+    {
+      "name": "Text-to-SQL Model",
+      "category": "Natural Language Processing",
+      "purpose": "Natural-language database querying"
+    },
+    {
+      "name": "TF-IDF Vectorizer",
+      "category": "Natural Language Processing",
+      "purpose": "Term-weighted text representation"
+    },
+    {
+      "name": "Topic-Sentiment Mixture Model",
+      "category": "Natural Language Processing",
+      "purpose": "Joint topic-sentiment discovery"
+    },
+    {
+      "name": "Unigram Language Model",
+      "category": "Natural Language Processing",
+      "purpose": "Single-token probability model"
+    },
+    {
+      "name": "Universal Sentence Encoder",
+      "category": "Natural Language Processing",
+      "purpose": "General-purpose sentence embeddings"
+    },
+    {
+      "name": "VADER Sentiment",
+      "category": "Natural Language Processing",
+      "purpose": "Rule/lexicon social sentiment"
+    },
+    {
+      "name": "Visual Question Answering",
+      "category": "Natural Language Processing",
+      "purpose": "Image-question answer generation"
+    },
+    {
+      "name": "Vulnerability Detection Model",
+      "category": "Natural Language Processing",
+      "purpose": "Security-defect code analysis"
+    },
+    {
+      "name": "Word2Vec Skip-Gram",
+      "category": "Natural Language Processing",
+      "purpose": "Context-predicting word embeddings"
+    },
+    {
+      "name": "Active-Set Method",
+      "category": "Optimization Algorithms",
+      "purpose": "Constraint-active-set quadratic programming"
+    },
+    {
+      "name": "AdaDelta",
+      "category": "Optimization Algorithms",
+      "purpose": "Adaptive delta learning rates"
+    },
+    {
+      "name": "Adafactor",
+      "category": "Optimization Algorithms",
+      "purpose": "Factored-second-moment memory-efficient Adam"
+    },
+    {
+      "name": "AdaFTRL",
+      "category": "Optimization Algorithms",
+      "purpose": "Adaptive FTRL online optimization"
+    },
+    {
+      "name": "AdamW",
+      "category": "Optimization Algorithms",
+      "purpose": "Adam with decoupled weight decay"
+    },
+    {
+      "name": "Alternating Direction Method of Multipliers",
+      "category": "Optimization Algorithms",
+      "purpose": "ADMM constrained splitting"
+    },
+    {
+      "name": "AMSGrad",
+      "category": "Optimization Algorithms",
+      "purpose": "Fixed-maximum adaptive rates"
+    },
+    {
+      "name": "Augmented Lagrangian",
+      "category": "Optimization Algorithms",
+      "purpose": "Constraint-augmented objective optimization"
+    },
+    {
+      "name": "Bayesian Optimization GP-EI",
+      "category": "Optimization Algorithms",
+      "purpose": "GP expected-improvement search"
+    },
+    {
+      "name": "Bayesian Optimization RF-SMAC",
+      "category": "Optimization Algorithms",
+      "purpose": "Random-forest surrogate tuning"
+    },
+    {
+      "name": "BFGS",
+      "category": "Optimization Algorithms",
+      "purpose": "Quasi-Newton secant update"
+    },
+    {
+      "name": "Brent's Method",
+      "category": "Optimization Algorithms",
+      "purpose": "Bracketing 1-D minimization"
+    },
+    {
+      "name": "Consensus ADMM",
+      "category": "Optimization Algorithms",
+      "purpose": "Distributed consensus splitting"
+    },
+    {
+      "name": "Covariance Matrix Adaptation",
+      "category": "Optimization Algorithms",
+      "purpose": "CMA sampling-distribution adaptation"
+    },
+    {
+      "name": "Cyclical Learning Rates",
+      "category": "Optimization Algorithms",
+      "purpose": "Triangular learning rate cycling"
+    },
+    {
+      "name": "Demon",
+      "category": "Optimization Algorithms",
+      "purpose": "Decay-momentum Adam variant"
+    },
+    {
+      "name": "Differential Evolution",
+      "category": "Optimization Algorithms",
+      "purpose": "Population-difference global optimization"
+    },
+    {
+      "name": "Dogleg Method",
+      "category": "Optimization Algorithms",
+      "purpose": "Powell dogleg trust-region step"
+    },
+    {
+      "name": "Evolutionary Zeroth-Order",
+      "category": "Optimization Algorithms",
+      "purpose": "Population gradient-free tuning"
+    },
+    {
+      "name": "FedNova",
+      "category": "Optimization Algorithms",
+      "purpose": "Normalized federated averaging"
+    },
+    {
+      "name": "Fibonacci Search",
+      "category": "Optimization Algorithms",
+      "purpose": "Fibonacci-interval 1-D search"
+    },
+    {
+      "name": "Frank-Wolfe",
+      "category": "Optimization Algorithms",
+      "purpose": "Conditional-gradient constrained convex opt"
+    },
+    {
+      "name": "Galore",
+      "category": "Optimization Algorithms",
+      "purpose": "Gradient-low-rank projection optimizer"
+    },
+    {
+      "name": "Gauss-Newton",
+      "category": "Optimization Algorithms",
+      "purpose": "Hessian-approximation least squares"
+    },
+    {
+      "name": "Genetic Algorithm",
+      "category": "Optimization Algorithms",
+      "purpose": "Evolutionary selection-variation search"
+    },
+    {
+      "name": "Gradient Descent",
+      "category": "Optimization Algorithms",
+      "purpose": "Iterative first-order minimization"
+    },
+    {
+      "name": "Interior Point Method",
+      "category": "Optimization Algorithms",
+      "purpose": "Barrier-function constrained optimization"
+    },
+    {
+      "name": "L-BFGS-B",
+      "category": "Optimization Algorithms",
+      "purpose": "Bounded limited-memory BFGS"
+    },
+    {
+      "name": "LARS",
+      "category": "Optimization Algorithms",
+      "purpose": "Layerwise adaptive rate scaling"
+    },
+    {
+      "name": "Limited Memory CMA-ES",
+      "category": "Optimization Algorithms",
+      "purpose": "Large-scale CMA variant"
+    },
+    {
+      "name": "Lion 8-bit",
+      "category": "Optimization Algorithms",
+      "purpose": "Quantized sign-momentum optimizer"
+    },
+    {
+      "name": "Local SGD",
+      "category": "Optimization Algorithms",
+      "purpose": "Federated local-update averaging"
+    },
+    {
+      "name": "Lookahead Optimizer",
+      "category": "Optimization Algorithms",
+      "purpose": "Slow-fast weight averaging optimizer"
+    },
+    {
+      "name": "Lookahead-FedAvg",
+      "category": "Optimization Algorithms",
+      "purpose": "Slow-fast federated averaging"
+    },
+    {
+      "name": "Mini-Batch Gradient Descent",
+      "category": "Optimization Algorithms",
+      "purpose": "Batched gradient updates"
+    },
+    {
+      "name": "Mirror Descent",
+      "category": "Optimization Algorithms",
+      "purpose": "Bregman-geometry convex optimization"
+    },
+    {
+      "name": "Multi-Fidelity Optimization",
+      "category": "Optimization Algorithms",
+      "purpose": "Cheap-cheap/expensive-model search"
+    },
+    {
+      "name": "Multiplicative Weights Update",
+      "category": "Optimization Algorithms",
+      "purpose": "Hedge online expert weighting"
+    },
+    {
+      "name": "Natural Gradient Descent",
+      "category": "Optimization Algorithms",
+      "purpose": "Fisher-metric gradient descent"
+    },
+    {
+      "name": "Nesterov Accelerated Gradient",
+      "category": "Optimization Algorithms",
+      "purpose": "Lookahead momentum descent"
+    },
+    {
+      "name": "Nonlinear Conjugate Gradient",
+      "category": "Optimization Algorithms",
+      "purpose": "Nonlinear CG optimization"
+    },
+    {
+      "name": "NorMuon",
+      "category": "Optimization Algorithms",
+      "purpose": "Normalized Muon optimizer"
+    },
+    {
+      "name": "NSGA-III",
+      "category": "Optimization Algorithms",
+      "purpose": "Many-objective reference-point GA"
+    },
+    {
+      "name": "Online Gradient Descent",
+      "category": "Optimization Algorithms",
+      "purpose": "Per-round gradient online learning"
+    },
+    {
+      "name": "Optuna Sampler TPE",
+      "category": "Optimization Algorithms",
+      "purpose": "Asynchronous TPE sampling"
+    },
+    {
+      "name": "ParMOO",
+      "category": "Optimization Algorithms",
+      "purpose": "Parallel multi-objective optimization"
+    },
+    {
+      "name": "Pattern Search",
+      "category": "Optimization Algorithms",
+      "purpose": "Mesh-adaptive direct search"
+    },
+    {
+      "name": "Pipeline Parallel SGD",
+      "category": "Optimization Algorithms",
+      "purpose": "Pipeline-bubble parallel training"
+    },
+    {
+      "name": "Platypus NSGA-II",
+      "category": "Optimization Algorithms",
+      "purpose": "Multi-objective genetic algorithm"
+    },
+    {
+      "name": "Population-Based Incremental Learning",
+      "category": "Optimization Algorithms",
+      "purpose": "Probabilistic-model PBIL evolution"
+    },
+    {
+      "name": "Probabilistic Coordinate Descent",
+      "category": "Optimization Algorithms",
+      "purpose": "Random-coordinate descent"
+    },
+    {
+      "name": "Proximal Gradient Descent",
+      "category": "Optimization Algorithms",
+      "purpose": "Composite nonsmooth minimization"
+    },
+    {
+      "name": "Proximal Newton",
+      "category": "Optimization Algorithms",
+      "purpose": "Second-order composite minimization"
+    },
+    {
+      "name": "Random Search",
+      "category": "Optimization Algorithms",
+      "purpose": "Baseline hyperparameter sampling"
+    },
+    {
+      "name": "Randomized Block Coordinate Descent",
+      "category": "Optimization Algorithms",
+      "purpose": "Randomized block minimization"
+    },
+    {
+      "name": "RMSprop",
+      "category": "Optimization Algorithms",
+      "purpose": "Decaying-average adaptive rates"
+    },
+    {
+      "name": "Saddle-Point Extragradient",
+      "category": "Optimization Algorithms",
+      "purpose": "Variational-inequality optimization"
+    },
+    {
+      "name": "Schedule-Free SGD",
+      "category": "Optimization Algorithms",
+      "purpose": "Averaged schedule-free SGD"
+    },
+    {
+      "name": "Shampoo",
+      "category": "Optimization Algorithms",
+      "purpose": "Kronecker-factored preconditioned SGD"
+    },
+    {
+      "name": "Simulated Annealing",
+      "category": "Optimization Algorithms",
+      "purpose": "Temperature-decay stochastic search"
+    },
+    {
+      "name": "SMS-EMOA",
+      "category": "Optimization Algorithms",
+      "purpose": "Hypervolume-indicator multi-objective EA"
+    },
+    {
+      "name": "Sophia",
+      "category": "Optimization Algorithms",
+      "purpose": "Second-order-clipped optimizer"
+    },
+    {
+      "name": "Successive Halving",
+      "category": "Optimization Algorithms",
+      "purpose": "Multi-armed resource racing"
+    },
+    {
+      "name": "Yogi",
+      "category": "Optimization Algorithms",
+      "purpose": "Controlled second-moment optimizer"
+    },
+    {
+      "name": "ZeRO Optimizer",
+      "category": "Optimization Algorithms",
+      "purpose": "Zero-redundancy memory optimization"
+    },
+    {
+      "name": "Zero-Order Optimization",
+      "category": "Optimization Algorithms",
+      "purpose": "Gradient-free finite-difference search"
+    },
+    {
+      "name": "Accelerated Failure Time Model",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Log-time survival regression"
+    },
+    {
+      "name": "Attentive Gaussian Process",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Attention-weighted GP mixture"
+    },
+    {
+      "name": "Attentive Neural Process",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Attention-based stochastic functions"
+    },
+    {
+      "name": "Auxiliary Particle Filter",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Lookahead-auxiliary state filter"
+    },
+    {
+      "name": "Bayes by Backprop",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Variational inference BNN"
+    },
+    {
+      "name": "Bayesian Active Learning",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Uncertainty-posterior query strategy"
+    },
+    {
+      "name": "Bayesian Changepoint Detection",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Posterior changepoint identification"
+    },
+    {
+      "name": "Bayesian Cox Proportional Hazards",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Survival-model posterior inference"
+    },
+    {
+      "name": "Bayesian Generalized Linear Model",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Bayesian GLM inference"
+    },
+    {
+      "name": "Bayesian Optimization",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Surrogate-model global optimization"
+    },
+    {
+      "name": "Bayesian Probit via Auxiliary Variables",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Data-augmented probit sampling"
+    },
+    {
+      "name": "Beta Process",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Sparse latent-feature prior model"
+    },
+    {
+      "name": "Chinese Restaurant Franchise",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Hierarchical CRP topic model"
+    },
+    {
+      "name": "Collective Matrix Factorization",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Multi-relation Bayesian factorization"
+    },
+    {
+      "name": "Completely Random Measures",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Additive nonparametric measures"
+    },
+    {
+      "name": "Cutset Networks",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "OR-gate probabilistic circuits"
+    },
+    {
+      "name": "Deep Bayesian Network",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Deep generative directed model"
+    },
+    {
+      "name": "Deep Ensembles",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Randomized-initialization uncertainty ensembles"
+    },
+    {
+      "name": "Deep Kernel Learning",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Neural-feature kernel GP"
+    },
+    {
+      "name": "Deep Latent Gaussian Model",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Deep hierarchical latent Gaussian"
+    },
+    {
+      "name": "Doubly Stochastic Variational GP",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Variational deep GP inference"
+    },
+    {
+      "name": "Energy-Based Model",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Unnormalized density via energy"
+    },
+    {
+      "name": "Entropy Search",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Information acquisition for global opt"
+    },
+    {
+      "name": "Factorial Hidden Markov Model",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Factorized hidden dynamics"
+    },
+    {
+      "name": "Factorial HMM",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Multiple interacting hidden chains"
+    },
+    {
+      "name": "Gaussian Process Latent Variable Model",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Probabilistic nonlinear embedding"
+    },
+    {
+      "name": "Gibbs Sampling",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Conditional-sequential posterior sampling"
+    },
+    {
+      "name": "Glow",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "1x1-invertible convolution flow"
+    },
+    {
+      "name": "Hamiltonian Monte Carlo",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Gradient-informed posterior sampling"
+    },
+    {
+      "name": "IAF",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Inverse autoregressive flow"
+    },
+    {
+      "name": "Infinite Tucker Decomposition",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Nonparametric tensor decomposition"
+    },
+    {
+      "name": "Input-Output HMM",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Conditioned hidden Markov model"
+    },
+    {
+      "name": "Kalman Filter",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Optimal linear Gaussian state estimation"
+    },
+    {
+      "name": "Laplace Approximation for NNs",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Curvature-based posterior approximation"
+    },
+    {
+      "name": "Laplace Process",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Heavy-tailed process regression"
+    },
+    {
+      "name": "Laplace Redux",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Curvature BNN approximation"
+    },
+    {
+      "name": "Latent Dirichlet Allocation",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Bayesian topic model"
+    },
+    {
+      "name": "Latent Neural Process",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Latent-variable neural process"
+    },
+    {
+      "name": "Linear Model of Coregionalization",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Multi-scale multi-task GP"
+    },
+    {
+      "name": "Markov Chain Monte Carlo for State Space",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Batch posterior state estimation"
+    },
+    {
+      "name": "Markov Jump Process",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Continuous-time Markov dynamics"
+    },
+    {
+      "name": "Multi-Task Gaussian Process",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Shared-kernel multi-output GP"
+    },
+    {
+      "name": "Naive Bayes Classifier",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Bayesian independence-assumption classification"
+    },
+    {
+      "name": "Nested Sampling",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Bayesian evidence via likelihood contours"
+    },
+    {
+      "name": "Neural Process",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Stochastic-function meta-learning model"
+    },
+    {
+      "name": "Nonparametric Bayesian HMM",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Infinite-state HMM (iHMM)"
+    },
+    {
+      "name": "Normalizing Flows",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Invertible density transformation"
+    },
+    {
+      "name": "Particle Filter",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Sequential Monte Carlo state estimation"
+    },
+    {
+      "name": "Parzen Window Density Estimation",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Kernel-window density estimation"
+    },
+    {
+      "name": "PixelRNN",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Row-LSTM autoregressive image model"
+    },
+    {
+      "name": "Probability of Improvement",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Improvement-probability acquisition"
+    },
+    {
+      "name": "Product of Gaussian Process Experts",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Multiplicative GP combination"
+    },
+    {
+      "name": "Recurrent Chinese Restaurant Process",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Temporal topic clustering"
+    },
+    {
+      "name": "Relational Topic Model",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Link+text Bayesian network model"
+    },
+    {
+      "name": "Self-Normalized Importance Sampling",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Normalized proposal weighting"
+    },
+    {
+      "name": "Slice Sampling",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Auxiliary-uniform sampling method"
+    },
+    {
+      "name": "Sliced Score Matching",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Random-projection score estimation"
+    },
+    {
+      "name": "SMC Samplers",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Tempered SMC for static models"
+    },
+    {
+      "name": "SoftBART",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Soft Bayesian additive trees"
+    },
+    {
+      "name": "Sparse Gaussian Process",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Inducing-point scalable GP"
+    },
+    {
+      "name": "Subspace Inference",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Subspace-restricted posterior inference"
+    },
+    {
+      "name": "SWA",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Stochastic weight averaging ensembling"
+    },
+    {
+      "name": "Thompson Sampling",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Posterior-sampling bandit strategy"
+    },
+    {
+      "name": "Variational Bayes",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Deterministic posterior approximation"
+    },
+    {
+      "name": "Variational Bayesian GMM",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Automatic-complexity mixture clustering"
+    },
+    {
+      "name": "Warped Gaussian Process",
+      "category": "Probabilistic & Bayesian Models",
+      "purpose": "Nonparametric output warping"
+    },
+    {
+      "name": " DuoRec",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Model-agnostic augmented sequential rec"
+    },
+    {
+      "name": "Adaptive-Factorization-Expert",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Adaptive-expert multi-task rec"
+    },
+    {
+      "name": "AFM",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Attentional factorization machines"
+    },
+    {
+      "name": "APAN",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Asynchronous-periodic-attention rec"
+    },
+    {
+      "name": "ARC-II",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Convolutional matching architecture"
+    },
+    {
+      "name": "AutoFeature",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Automatic-feature-selection CTR"
+    },
+    {
+      "name": "AutoRec",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Autoencoder-based collaborative filtering"
+    },
+    {
+      "name": "Bert-Match",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "BERT-pairwise matching"
+    },
+    {
+      "name": "BERT4Rec-P",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Personalized BERT4Rec variant"
+    },
+    {
+      "name": "BST",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Behavior-sequence-transformer CTR"
+    },
+    {
+      "name": "CAN",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Co-action-network feature-interaction CTR"
+    },
+    {
+      "name": "Click-Through-Rate Deep Model",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "CTR-prediction neural model"
+    },
+    {
+      "name": "ComiRec",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Controllable multi-interest framework"
+    },
+    {
+      "name": "DCCF",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Dual-correlation-contrastive rec"
+    },
+    {
+      "name": "Debias-Rec",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Selection/debias recommendation"
+    },
+    {
+      "name": "DGNN",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Dynamic-graph neural network rec"
+    },
+    {
+      "name": "DiffNet",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Diffusion-network social rec"
+    },
+    {
+      "name": "DIIN",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Dense-interactive-inference network"
+    },
+    {
+      "name": "DIN",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Deep-interest-network attention CTR"
+    },
+    {
+      "name": "DKN",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Knowledge-aware news recommendation"
+    },
+    {
+      "name": "DSSM",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Deep-structured semantic matching"
+    },
+    {
+      "name": "ESMM",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Entire-space multi-task conversion model"
+    },
+    {
+      "name": "EulerNet",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Euler-interaction CTR model"
+    },
+    {
+      "name": "EvolveGCN",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Evolutionary graph convolution rec"
+    },
+    {
+      "name": "EXP3",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Adversarial-multiarmed-bandit rec"
+    },
+    {
+      "name": "Explore-Then-Commit",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Two-phase exploration rec"
+    },
+    {
+      "name": "FAT-DeepFM",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Field-aware transformer CTR"
+    },
+    {
+      "name": "FiBiNET",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Bilinear-feature-interaction recommendation"
+    },
+    {
+      "name": "GRU4Rec",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Session-based GRU recommendation"
+    },
+    {
+      "name": "KGSR",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Knowledge-graph social recommendation"
+    },
+    {
+      "name": "KGTR",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Knowledge-graph transformer recommendation"
+    },
+    {
+      "name": "LambdaFM",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Lambda-rank factorization machines"
+    },
+    {
+      "name": "LightGCL",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "SVD-graph-contrastive rec"
+    },
+    {
+      "name": "LinUCB-Rec",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Linear-upper-confidence rec"
+    },
+    {
+      "name": "LLMRA",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "LLM-ranking-augmented rec"
+    },
+    {
+      "name": "LT-OCF",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Long-term open collaborative filtering"
+    },
+    {
+      "name": "M2M",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Multi-task mixture model"
+    },
+    {
+      "name": "MACR",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Causal-deconfounded rec"
+    },
+    {
+      "name": "MGAE",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Masked-graph-autoencoder recommendation"
+    },
+    {
+      "name": "MHCN",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Multi-channel-hypergraph social rec"
+    },
+    {
+      "name": "MOPO-Rec",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Model-based-RL rec"
+    },
+    {
+      "name": "Mult-VAE",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Multinomial-VAE recommendation"
+    },
+    {
+      "name": "NARM",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Neural-attentional session recommendation"
+    },
+    {
+      "name": "NeuMF",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Neural-matrix-factorization hybrid"
+    },
+    {
+      "name": "NGCF",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Neural-graph-collaborative filtering"
+    },
+    {
+      "name": "NGCF-Light",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Simplified-NGCF rec"
+    },
+    {
+      "name": "ONCE",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Online-LLM-embedding rec"
+    },
+    {
+      "name": "P5",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Prompt-based generative rec"
+    },
+    {
+      "name": "PG-Rec",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Policy-gradient slate rec"
+    },
+    {
+      "name": "RankNet Neural",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Neural-pairwise ranking"
+    },
+    {
+      "name": "Recformer",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Transformer transferable rec"
+    },
+    {
+      "name": "SDM",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Sequential-deep-matching dual-tower"
+    },
+    {
+      "name": "Shared-Bottom Multi-Task",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Hard-parameter-sharing multi-task model"
+    },
+    {
+      "name": "SLMRec",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Self-supervised-learning multi-task rec"
+    },
+    {
+      "name": "SNQN",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Supervised-negative-Q-network rec"
+    },
+    {
+      "name": "Softmax Ranking",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Softmax-over-items ranking"
+    },
+    {
+      "name": "SR-GNN",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Session-graph neural recommendation"
+    },
+    {
+      "name": "SVD Collaborative Filtering",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Biased-matrix-factorization recommendation"
+    },
+    {
+      "name": "SVD-GCN",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "SVD-smoothed-GCN rec"
+    },
+    {
+      "name": "TiSASRec",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Time-interval-aware self-attention recommendation"
+    },
+    {
+      "name": "UltraGCN",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Ultra-simplification-GCN rec"
+    },
+    {
+      "name": "UniSRec",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Unified-sequential transferable rec"
+    },
+    {
+      "name": "User-Based Collaborative Filtering",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "User-similarity recommendation"
+    },
+    {
+      "name": "VQ-LLM",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Quantized-code LLM rec"
+    },
+    {
+      "name": "Weighted-BPR",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Confidence-weighted BPR"
+    },
+    {
+      "name": "Wide & Deep",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Memorization+generalization recommendation"
+    },
+    {
+      "name": "YoutubeDNN",
+      "category": "Recommender Systems & Ranking",
+      "purpose": "Large-scale candidate-generation ranking"
+    },
+    {
+      "name": "A3C",
+      "category": "Reinforcement Learning",
+      "purpose": "Asynchronous advantage actor-critic"
+    },
+    {
+      "name": "ACKTR",
+      "category": "Reinforcement Learning",
+      "purpose": "Kronecker-factored trust region"
+    },
+    {
+      "name": "Adversarial IRL",
+      "category": "Reinforcement Learning",
+      "purpose": "Discriminator-based reward recovery"
+    },
+    {
+      "name": "AlphaDev",
+      "category": "Reinforcement Learning",
+      "purpose": "Sort-algorithm discovery RL"
+    },
+    {
+      "name": "Approximate Dynamic Programming",
+      "category": "Reinforcement Learning",
+      "purpose": "Function-approx dynamic programming"
+    },
+    {
+      "name": "APS",
+      "category": "Reinforcement Learning",
+      "purpose": "Active pretraining with successor features"
+    },
+    {
+      "name": "AWAC",
+      "category": "Reinforcement Learning",
+      "purpose": "Advantage-weighted actor-critic"
+    },
+    {
+      "name": "BEAR",
+      "category": "Reinforcement Learning",
+      "purpose": "Bootstrapping-error-reduction offline RL"
+    },
+    {
+      "name": "COptiDICE",
+      "category": "Reinforcement Learning",
+      "purpose": "Offline constrained optimization RL"
+    },
+    {
+      "name": "CQL",
+      "category": "Reinforcement Learning",
+      "purpose": "Conservative Q-learning offline RL"
+    },
+    {
+      "name": "DAgger",
+      "category": "Reinforcement Learning",
+      "purpose": "Dataset aggregation imitation"
+    },
+    {
+      "name": "Decision Transformer",
+      "category": "Reinforcement Learning",
+      "purpose": "Return-conditioned sequence modeling"
+    },
+    {
+      "name": "Diffusion-QL",
+      "category": "Reinforcement Learning",
+      "purpose": "Diffusion-policy Q-learning"
+    },
+    {
+      "name": "Double DQN",
+      "category": "Reinforcement Learning",
+      "purpose": "Target-network action decoupling"
+    },
+    {
+      "name": "Double Q-Learning",
+      "category": "Reinforcement Learning",
+      "purpose": "Decoupled-action Q estimation"
+    },
+    {
+      "name": "DPMM-RL",
+      "category": "Reinforcement Learning",
+      "purpose": "Dirichlet-process mixture meta-RL"
+    },
+    {
+      "name": "DPO",
+      "category": "Reinforcement Learning",
+      "purpose": "Direct preference optimization"
+    },
+    {
+      "name": "Dreamer",
+      "category": "Reinforcement Learning",
+      "purpose": "Latent-imagination model-based RL"
+    },
+    {
+      "name": "DrQ",
+      "category": "Reinforcement Learning",
+      "purpose": "Data-augmented actor-critic"
+    },
+    {
+      "name": "DrQ-v2",
+      "category": "Reinforcement Learning",
+      "purpose": "Scaling data-augmented RL"
+    },
+    {
+      "name": "Dyna-Q",
+      "category": "Reinforcement Learning",
+      "purpose": "Tabular Dyna-Q planning"
+    },
+    {
+      "name": "EDAC",
+      "category": "Reinforcement Learning",
+      "purpose": "Ensemble-diversified offline RL"
+    },
+    {
+      "name": "EfficientZero",
+      "category": "Reinforcement Learning",
+      "purpose": "Sample-efficient MuZero"
+    },
+    {
+      "name": "Eligibility Traces TD",
+      "category": "Reinforcement Learning",
+      "purpose": "Credit-assignment TD learning"
+    },
+    {
+      "name": "Emphatic TD",
+      "category": "Reinforcement Learning",
+      "purpose": "Interest-emphasis off-policy TD"
+    },
+    {
+      "name": "FunSearch",
+      "category": "Reinforcement Learning",
+      "purpose": "Program-search LLM evolution"
+    },
+    {
+      "name": "Go-Explore",
+      "category": "Reinforcement Learning",
+      "purpose": "Return-explore hard-exploration RL"
+    },
+    {
+      "name": "HER",
+      "category": "Reinforcement Learning",
+      "purpose": "Hindsight experience replay"
+    },
+    {
+      "name": "HIRO",
+      "category": "Reinforcement Learning",
+      "purpose": "High-low-level off-policy hierarchical RL"
+    },
+    {
+      "name": "ICM",
+      "category": "Reinforcement Learning",
+      "purpose": "Intrinsic curiosity module exploration"
+    },
+    {
+      "name": "LIIR",
+      "category": "Reinforcement Learning",
+      "purpose": "Learning intrinsic influence in MARL"
+    },
+    {
+      "name": "MAP-Elites",
+      "category": "Reinforcement Learning",
+      "purpose": "Multi-dimensional archive evolution"
+    },
+    {
+      "name": "MAPPO",
+      "category": "Reinforcement Learning",
+      "purpose": "Multi-agent PPO"
+    },
+    {
+      "name": "MaxMin Q-Learning",
+      "category": "Reinforcement Learning",
+      "purpose": "Min-ensemble overestimation control"
+    },
+    {
+      "name": "MAXQ",
+      "category": "Reinforcement Learning",
+      "purpose": "Decomposed-value hierarchical RL"
+    },
+    {
+      "name": "MCTS",
+      "category": "Reinforcement Learning",
+      "purpose": "Monte Carlo tree search planning"
+    },
+    {
+      "name": "Meta-MAPPO",
+      "category": "Reinforcement Learning",
+      "purpose": "Meta-learning MAPPO"
+    },
+    {
+      "name": "MPO",
+      "category": "Reinforcement Learning",
+      "purpose": "Maximum a-posteriori policy optimization"
+    },
+    {
+      "name": "Multi-Agent DDPG",
+      "category": "Reinforcement Learning",
+      "purpose": "Cooperative-competitive actor-critic"
+    },
+    {
+      "name": "Multi-Task Soft Actor-Critic",
+      "category": "Reinforcement Learning",
+      "purpose": "Shared multi-task SAC"
+    },
+    {
+      "name": "MuZero Unplugged",
+      "category": "Reinforcement Learning",
+      "purpose": "Offline model-based value RL"
+    },
+    {
+      "name": "Nash-MTL",
+      "category": "Reinforcement Learning",
+      "purpose": "Nash-bargaining multi-task RL"
+    },
+    {
+      "name": "Natural Actor-Critic",
+      "category": "Reinforcement Learning",
+      "purpose": "Fisher-natural-gradient actor-critic"
+    },
+    {
+      "name": "Neural Fictitious Self-Play",
+      "category": "Reinforcement Learning",
+      "purpose": "NFSP imperfect-info equilibrium"
+    },
+    {
+      "name": "OpenAI-ES",
+      "category": "Reinforcement Learning",
+      "purpose": "Antithetic-ES distributed RL"
+    },
+    {
+      "name": "ORPO",
+      "category": "Reinforcement Learning",
+      "purpose": "Odds-ratio preference optimization"
+    },
+    {
+      "name": "PCGrad",
+      "category": "Reinforcement Learning",
+      "purpose": "Projected-conflicting-gradient multi-task"
+    },
+    {
+      "name": "PlaNet",
+      "category": "Reinforcement Learning",
+      "purpose": "Latent-dynamics model-based control"
+    },
+    {
+      "name": "PopArt-IMPALA",
+      "category": "Reinforcement Learning",
+      "purpose": "PopArt normalized distributed RL"
+    },
+    {
+      "name": "ProMP",
+      "category": "Reinforcement Learning",
+      "purpose": "Proximal meta-policy search"
+    },
+    {
+      "name": "Q-Learning",
+      "category": "Reinforcement Learning",
+      "purpose": "Off-policy temporal-difference control"
+    },
+    {
+      "name": "QR-DQN",
+      "category": "Reinforcement Learning",
+      "purpose": "Quantile-regression distributional RL"
+    },
+    {
+      "name": "R2D2",
+      "category": "Reinforcement Learning",
+      "purpose": "Recurrent-replay distributed DQN"
+    },
+    {
+      "name": "R2D3",
+      "category": "Reinforcement Learning",
+      "purpose": "Recurrent-replay distributed DQN v3"
+    },
+    {
+      "name": "Rainbow DQN",
+      "category": "Reinforcement Learning",
+      "purpose": "Combined DQN improvements"
+    },
+    {
+      "name": "RCPO",
+      "category": "Reinforcement Learning",
+      "purpose": "Reward-constrained policy optimization"
+    },
+    {
+      "name": "Relative Entropy Policy Search",
+      "category": "Reinforcement Learning",
+      "purpose": "Trust-region relative-entropy RL"
+    },
+    {
+      "name": "RL2",
+      "category": "Reinforcement Learning",
+      "purpose": "Recurrent meta-RL"
+    },
+    {
+      "name": "SAC-RND",
+      "category": "Reinforcement Learning",
+      "purpose": "SAC with random-network distillation"
+    },
+    {
+      "name": "Safe SAC",
+      "category": "Reinforcement Learning",
+      "purpose": "Safety-constrained soft actor-critic"
+    },
+    {
+      "name": "Simulation-Based Search",
+      "category": "Reinforcement Learning",
+      "purpose": "MCTS policy search"
+    },
+    {
+      "name": "Soft Actor-Critic",
+      "category": "Reinforcement Learning",
+      "purpose": "Maximum-entropy continuous control"
+    },
+    {
+      "name": "Theory of Mind Network",
+      "category": "Reinforcement Learning",
+      "purpose": "Belief-modeling social RL"
+    },
+    {
+      "name": "Trust Region Policy Optimization",
+      "category": "Reinforcement Learning",
+      "purpose": "KL-trust-region policy optimization"
+    },
+    {
+      "name": "VALOR",
+      "category": "Reinforcement Learning",
+      "purpose": "Variational option discovery"
+    },
+    {
+      "name": "VarBAD",
+      "category": "Reinforcement Learning",
+      "purpose": "Bayesian-adaptive deep meta-RL"
+    },
+    {
+      "name": "VDN",
+      "category": "Reinforcement Learning",
+      "purpose": "Value decomposition networks"
+    },
+    {
+      "name": "ABS-Defense",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Artificial-brain-stimulation-defense"
+    },
+    {
+      "name": "ALE-2D",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "2D-accumulated-local-effects"
+    },
+    {
+      "name": "AlphaFold3",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "AlphaFold3-biomolecular-model"
+    },
+    {
+      "name": "BLIP-2-FlanT5",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "BLIP-2-FlanT5-model"
+    },
+    {
+      "name": "Chemical-Reaction-Computing",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Chemical-computing-ML"
+    },
+    {
+      "name": "Claude-3",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Claude-3-vision-language-model"
+    },
+    {
+      "name": "CM3Leon",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "CM3leon-multimodal-generation"
+    },
+    {
+      "name": "Command-R+",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Cohere-command-R-plus-model"
+    },
+    {
+      "name": "Complexity-Based-CoT",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Complexity-scaled-CoT-selection"
+    },
+    {
+      "name": "CrossViT",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Dual-token-vision-transformer"
+    },
+    {
+      "name": "DeepTaylor-Decomposition",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "DeepTaylor-decomposition-attributions"
+    },
+    {
+      "name": "Eigen-CAM",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "EigenCAM-class-activation-mapping"
+    },
+    {
+      "name": "Emotion-Recognition-Multimodal",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Multimodal-emotion-recognition"
+    },
+    {
+      "name": "EnbPI-Conformal",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Ensemble-batch-prediction-intervals"
+    },
+    {
+      "name": "EuroLLM",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "EuroLLM-eu-model"
+    },
+    {
+      "name": "Functionally-Equivalent-Extraction",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Exact-model-extraction"
+    },
+    {
+      "name": "Graph Kernel Methods",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Graph-similarity kernel learning"
+    },
+    {
+      "name": "Grounding-DINO-Foundation",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Open-set-detection-foundation"
+    },
+    {
+      "name": "Heart-Sound-Biometric",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Heart-sound-biometrics"
+    },
+    {
+      "name": "HippoRAG",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Neurobiologically-inspired-retrieval"
+    },
+    {
+      "name": "Immune-Network-Algorithm",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Immune-network-algorithm"
+    },
+    {
+      "name": "Inner-Monologue",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Embodied-reasoning-language-agent"
+    },
+    {
+      "name": "Jumping-Knowledge Networks",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Layer-adaptive-JK network"
+    },
+    {
+      "name": "Lean-Dojo",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "LeanDojo-theorem-proving"
+    },
+    {
+      "name": "LOLA-Values",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Leave-one-out-local-attributions"
+    },
+    {
+      "name": "Mixtral-MoE",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Mistral-sparse-MoE"
+    },
+    {
+      "name": "NequIP-MD",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "NequIP-molecular-dynamics"
+    },
+    {
+      "name": "NodeFormer-Kernel",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Kernelized-linear-attention NodeFormer"
+    },
+    {
+      "name": "Platt-Scaling",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Sigmoid-platt-calibration"
+    },
+    {
+      "name": "Product-Key-Memory",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Product-key-memory-layers"
+    },
+    {
+      "name": "Reprompt",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Retrospective-prompt-optimization"
+    },
+    {
+      "name": "Rough-Set-Feature-Selection",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Rough-set-feature-selection"
+    },
+    {
+      "name": "RT-2",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Vision-language-action-robotics-transformer"
+    },
+    {
+      "name": "RWKV",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Receptance-weighted-key-value-linear-transformer"
+    },
+    {
+      "name": "Self-Verification",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "LLM-self-consistency-verification"
+    },
+    {
+      "name": "Speculative-Decoding",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Draft-verify-speculative-generation"
+    },
+    {
+      "name": "SpiNNaker-Neuromorphic",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "SpiNNaker-neuromorphic"
+    },
+    {
+      "name": "Square-Attack",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Black-box-square-attack"
+    },
+    {
+      "name": "STDP Learning",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Spike-timing-dependent-plasticity learning"
+    },
+    {
+      "name": "TOFU-Unlearning",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Task-oriented-forgetting-unlearning"
+    },
+    {
+      "name": "Tree-Explainer-Decision",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-decision-plot-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Blocked",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-blocked-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Bundling",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-bundling-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Coinciding",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-coinciding-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Completing",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-completing-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Compressing",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-compressing-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-CuttingEdge",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-cutting-edge-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Decline",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-decline-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Dicing",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-dicing-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Ed",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-ed-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Inferno",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-inferno-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Mannered",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-mannered-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Medical",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-medical-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Mixed",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-mixed-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Paddling",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-paddling-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Parading",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-parading-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Polishing",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-polishing-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Preserving-Salt",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-preserving-salt-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Pumping",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-pumping-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Rational",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-rational-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Recorded",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-recorded-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Rocking",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-rocking-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Show",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-show-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Sprinting",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-sprinting-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Streaming",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-streaming-visualization"
+    },
+    {
+      "name": "Tree-Explainer-Force-Trustworthy",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "TreeExplainer-force-trustworthy-visualization"
+    },
+    {
+      "name": "WeightNet",
+      "category": "Specialized & Emerging Methods",
+      "purpose": "Weight-generating-network convolution"
+    },
+    {
+      "name": "AdaBoost",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Boosting ensemble weighting misclassified samples"
+    },
+    {
+      "name": "Alternating Decision Trees",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Boosted decision trees with alternating nodes"
+    },
+    {
+      "name": "Averaged One-Dependence Estimators",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Ensemble of one-dependence Bayesian classifiers"
+    },
+    {
+      "name": "Averaged Perceptron",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Perceptron with averaged weights for stability"
+    },
+    {
+      "name": "BalanceCascade",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Sequential balanced ensemble pruning negatives"
+    },
+    {
+      "name": "Bayes Net with K2 Search",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Structure-learned Bayesian classifier"
+    },
+    {
+      "name": "Bayesian Network Classifier",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Classification via learned Bayesian network"
+    },
+    {
+      "name": "Bernoulli Naive Bayes",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Naive Bayes for binary features"
+    },
+    {
+      "name": "CatBoost",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Gradient boosting with native categorical feature handling"
+    },
+    {
+      "name": "Chi-square Automatic Interaction Detection",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Tree splits via chi-square significance"
+    },
+    {
+      "name": "Class-Weighted Random Forest",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Random forest compensating class imbalance"
+    },
+    {
+      "name": "Concept-adapting Very Fast Decision Tree",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Drift-adaptive Hoeffding tree"
+    },
+    {
+      "name": "Cost-Sensitive Decision Tree",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Tree induction with asymmetric misclassification costs"
+    },
+    {
+      "name": "Cost-Sensitive SVM",
+      "category": "Supervised Learning - Classification",
+      "purpose": "SVM with per-class penalty weights"
+    },
+    {
+      "name": "Decision Tree (C4.5/C5.0)",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Tree induction with gain ratio and pruning"
+    },
+    {
+      "name": "Decision Tree (ID3)",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Tree induction via information gain"
+    },
+    {
+      "name": "EasyEnsemble",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Bagging of balanced subsets for imbalance"
+    },
+    {
+      "name": "Error-Correcting Output Codes",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Multiclass via coded binary classifiers"
+    },
+    {
+      "name": "Extra Trees",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Randomized-tree ensemble with random split thresholds"
+    },
+    {
+      "name": "Extremely Randomized Trees Ensemble",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Extra Trees variant for high randomness"
+    },
+    {
+      "name": "Fuzzy KNN",
+      "category": "Supervised Learning - Classification",
+      "purpose": "kNN with fuzzy membership aggregation"
+    },
+    {
+      "name": "Gaussian Naive Bayes",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Naive Bayes with Gaussian feature likelihoods"
+    },
+    {
+      "name": "Generalized Learning Vector Quantization",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Prototype-based nearest-prototype classifier"
+    },
+    {
+      "name": "Gradient Boosting Machines",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Sequential error-correcting ensemble of weak trees"
+    },
+    {
+      "name": "Gustafson-Kessel Classifier",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Fuzzy classifier with adaptive cluster metrics"
+    },
+    {
+      "name": "Hoeffding Tree",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Streaming decision tree with Hoeffding bounds"
+    },
+    {
+      "name": "Isolation Forest Classifier",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Isolation-based ensemble for anomaly-aware splits"
+    },
+    {
+      "name": "K-Nearest Neighbors",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Nonparametric instance-based classifier"
+    },
+    {
+      "name": "Kernel SVM",
+      "category": "Supervised Learning - Classification",
+      "purpose": "SVM with implicit feature-space mapping"
+    },
+    {
+      "name": "Large Margin Nearest Neighbor",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Metric learning for large-margin kNN"
+    },
+    {
+      "name": "Learning Vector Quantization",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Competitive prototype-based classifier"
+    },
+    {
+      "name": "Least Squares SVM",
+      "category": "Supervised Learning - Classification",
+      "purpose": "SVM solved via least squares"
+    },
+    {
+      "name": "Linear Discriminant Analysis",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Dimensionality reduction + classification via class means/covariance"
+    },
+    {
+      "name": "Linear SVM",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Max-margin linear classifier"
+    },
+    {
+      "name": "Logistic Model Trees",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Hybrid logistic regression at tree leaves"
+    },
+    {
+      "name": "Logistic Regression",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Linear probabilistic classifier for binary/multiclass problems"
+    },
+    {
+      "name": "Markov Blanket Classifier",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Classifier using Markov blanket features"
+    },
+    {
+      "name": "Minimum Distance Classifier",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Assigns class of nearest class centroid"
+    },
+    {
+      "name": "Model Trees",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Regression trees with linear models at leaves"
+    },
+    {
+      "name": "Multinomial Naive Bayes",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Naive Bayes for count/text features"
+    },
+    {
+      "name": "Nearest Centroid Classifier",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Centroid-based linear classifier"
+    },
+    {
+      "name": "Neighborhood Components Analysis",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Learns a Mahalanobis metric for kNN"
+    },
+    {
+      "name": "Nu-SVM",
+      "category": "Supervised Learning - Classification",
+      "purpose": "SVM variant controlling margin-error tradeoff via nu"
+    },
+    {
+      "name": "One-vs-One SVM",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Multiclass SVM via pairwise binary SVMs"
+    },
+    {
+      "name": "Parzen Window Classifier",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Kernel density estimate classification"
+    },
+    {
+      "name": "Perceptron",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Linear threshold classifier, simplest neural unit"
+    },
+    {
+      "name": "Possibilistic C-Means Classifier",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Possibilistic clustering based classifier"
+    },
+    {
+      "name": "Quadratic Discriminant Analysis",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Nonlinear classifier allowing per-class covariance matrices"
+    },
+    {
+      "name": "Radius Neighbors Classifier",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Classifies points within fixed radius"
+    },
+    {
+      "name": "Random Forest",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Ensemble of bagged decision trees with random feature subsets"
+    },
+    {
+      "name": "Random Patches",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Ensemble on random subsets of rows and columns"
+    },
+    {
+      "name": "Random Subspace Method",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Ensemble training on random feature subsets"
+    },
+    {
+      "name": "Regularized Discriminant Analysis",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Shrinks LDA/QDA toward each other"
+    },
+    {
+      "name": "Relevance Vector Machine",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Sparse Bayesian kernel classifier"
+    },
+    {
+      "name": "Rocchio Classifier",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Centroid classifier with relevance feedback"
+    },
+    {
+      "name": "Rosenblatt Perceptron",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Original online linear classifier for separable data"
+    },
+    {
+      "name": "RUSBoost",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Boosting with random under-sampling"
+    },
+    {
+      "name": "SAMME",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Multiclass extension of AdaBoost"
+    },
+    {
+      "name": "SAMME.R",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Real-valued multiclass AdaBoost variant"
+    },
+    {
+      "name": "SMOTE-Boost",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Boosting with synthetic minority oversampling"
+    },
+    {
+      "name": "Stochastic Gradient Descent Classifier",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Linear classifier trained with mini-batch SGD"
+    },
+    {
+      "name": "Tree-Augmented Naive Bayes",
+      "category": "Supervised Learning - Classification",
+      "purpose": "NB with tree-structured feature dependencies"
+    },
+    {
+      "name": "Voted Perceptron",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Perceptron storing averaged weight history"
+    },
+    {
+      "name": "Weighted Softmax Regression",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Softmax with class weights"
+    },
+    {
+      "name": "Winnow Algorithm",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Multiplicative-update linear classifier"
+    },
+    {
+      "name": "XGBoost",
+      "category": "Supervised Learning - Classification",
+      "purpose": "Regularized gradient-boosted trees optimized for speed"
+    },
+    {
+      "name": "Automatic Relevance Determination",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Bayesian regression with per-feature relevance"
+    },
+    {
+      "name": "Average Ensembles Regressor",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Weighted regression ensemble"
+    },
+    {
+      "name": "Bagging Regressor",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Bootstrap-averaged base regressors"
+    },
+    {
+      "name": "Bayesian Structural Time Series",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Probabilistic structural regression for series"
+    },
+    {
+      "name": "Best Subset Selection",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Exhaustive subset search regression"
+    },
+    {
+      "name": "CatBoost Regressor",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Boosted trees with ordered boosting for regression"
+    },
+    {
+      "name": "Curds and Whey",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Multivariate regression via canonical shrinkage"
+    },
+    {
+      "name": "Dantzig Selector",
+      "category": "Supervised Learning - Regression",
+      "purpose": "L1-constrained linear estimator"
+    },
+    {
+      "name": "Elastic Net with Cross-Validation",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Tuned mixed-penalty linear regression"
+    },
+    {
+      "name": "Elman Network",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Context-layer recurrent regressor"
+    },
+    {
+      "name": "Extra Trees Regressor",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Randomized split tree ensemble for regression"
+    },
+    {
+      "name": "Extreme Learning Machine Regressor",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Random-hidden-layer fast neural fit"
+    },
+    {
+      "name": "Fourier Series Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Periodic signal regression on harmonic basis"
+    },
+    {
+      "name": "Fused Lasso",
+      "category": "Supervised Learning - Regression",
+      "purpose": "L1 on coefficients and successive differences"
+    },
+    {
+      "name": "Fuzzy Wavelet Neural Network",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Hybrid fuzzy-wavelet regression"
+    },
+    {
+      "name": "GAMBOOST",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Boosted generalized additive models"
+    },
+    {
+      "name": "Gaussian Process Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Bayesian nonparametric regression with uncertainty"
+    },
+    {
+      "name": "Generalized Additive Model",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Additive sum of univariate smooth functions"
+    },
+    {
+      "name": "Generalized Least Squares",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Regression with correlated error covariance"
+    },
+    {
+      "name": "GUIDE Ensemble",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Ensemble of unbiased regression trees"
+    },
+    {
+      "name": "HS Fuzzy Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Fuzzy-rule based regression"
+    },
+    {
+      "name": "Interval Type-2 Fuzzy Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Uncertain fuzzy membership regression"
+    },
+    {
+      "name": "K-Nearest Neighbors Regressor",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Instance-based average of neighbor targets"
+    },
+    {
+      "name": "Kalman Filter Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "State-space recursive regressor"
+    },
+    {
+      "name": "Kernel Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Nadaraya-Watson kernel-weighted regression"
+    },
+    {
+      "name": "Lasso Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "L1-regularized linear regression for sparsity"
+    },
+    {
+      "name": "Least Angle Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Forward stagewise linear regression path"
+    },
+    {
+      "name": "Linear Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Least-squares fit of a linear predictor"
+    },
+    {
+      "name": "Liquid State Machine",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Spiking reservoir regressor"
+    },
+    {
+      "name": "Locally Weighted Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Fits local models weighted by proximity"
+    },
+    {
+      "name": "Mob Recursive Partitioning",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Model-based recursive partitioning"
+    },
+    {
+      "name": "Multi-Output Gradient Boosting",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Boosting for vector-valued targets"
+    },
+    {
+      "name": "Multiple Additive Regression Trees",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Sum-of-trees regression boosting"
+    },
+    {
+      "name": "Multivariate Linear Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Joint modeling of multiple targets"
+    },
+    {
+      "name": "Natural Cubic Spline",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Smoothest interpolating cubic spline"
+    },
+    {
+      "name": "Nonnegative Least Squares",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Constrained least squares with positive coefficients"
+    },
+    {
+      "name": "Orthogonal Matching Pursuit",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Sparse regression via greedy atom selection"
+    },
+    {
+      "name": "Partial Least Squares Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Latent-factor regression for collinear predictors"
+    },
+    {
+      "name": "Particle Filter Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Monte Carlo state-space regression"
+    },
+    {
+      "name": "Piecewise Linear Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Segmented linear fits with breakpoints"
+    },
+    {
+      "name": "Polynomial Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Nonlinear fit via polynomial features"
+    },
+    {
+      "name": "Priestley-Chao Kernel Estimator",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Boundary-corrected kernel regression"
+    },
+    {
+      "name": "Quinlan's M5 Model Tree",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Tree with multivariate linear leaves"
+    },
+    {
+      "name": "Radial Basis Function Network",
+      "category": "Supervised Learning - Regression",
+      "purpose": "RBF-hidden-layer neural regressor"
+    },
+    {
+      "name": "Random Forest Regressor",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Bagged tree ensemble for regression"
+    },
+    {
+      "name": "Random Sample Consensus Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Consensus-based robust regression"
+    },
+    {
+      "name": "Reduced Rank Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Regression with low-rank coefficient matrix"
+    },
+    {
+      "name": "Regression Splines with MARS",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Multivariate adaptive regression splines"
+    },
+    {
+      "name": "Relevance Vector Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Sparse Bayesian kernel regressor"
+    },
+    {
+      "name": "RETIS Tree",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Recursive tree regression with splits"
+    },
+    {
+      "name": "Robust Polynomial Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Polynomial fit with robust loss"
+    },
+    {
+      "name": "RuleFit",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Rule ensemble + linear terms regression"
+    },
+    {
+      "name": "Smoothing Spline",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Penalized spline fit balancing smoothness"
+    },
+    {
+      "name": "Sparse Group Lasso",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Combined within/between group sparsity"
+    },
+    {
+      "name": "Spline Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Regression with piecewise polynomial splines"
+    },
+    {
+      "name": "Stacked Regressor",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Meta-model over base regression predictions"
+    },
+    {
+      "name": "Stage-wise Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Forward stepwise subset selection"
+    },
+    {
+      "name": "Support Vector Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Epsilon-insensitive tube regression"
+    },
+    {
+      "name": "Symbolic Regression (GP)",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Expression-tree regression via genetic programming"
+    },
+    {
+      "name": "Takagi-Sugeno Fuzzy Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Fuzzy rule consequent regression"
+    },
+    {
+      "name": "Theil-Sen Regressor",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Robust median-based linear regression"
+    },
+    {
+      "name": "Time Delay Neural Network",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Lag-embedded neural regressor"
+    },
+    {
+      "name": "Twin Support Vector Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Twin-model epsilon-SVR variant"
+    },
+    {
+      "name": "Unscented Kalman Filter",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Sigma-point nonlinear state regression"
+    },
+    {
+      "name": "Variational Bayesian Linear Regression",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Approximate posterior linear regression"
+    },
+    {
+      "name": "XGBoost Regressor",
+      "category": "Supervised Learning - Regression",
+      "purpose": "Regularized boosted trees for regression"
+    },
+    {
+      "name": "ARIMA",
+      "category": "Time Series & Forecasting",
+      "purpose": "Integrated autoregressive-moving-average forecasting"
+    },
+    {
+      "name": "Augmented Dickey-Fuller Test",
+      "category": "Time Series & Forecasting",
+      "purpose": "Stationarity testing"
+    },
+    {
+      "name": "Bagged ETS",
+      "category": "Time Series & Forecasting",
+      "purpose": "Bootstrap-ensembled exponential smoothing"
+    },
+    {
+      "name": "BATS",
+      "category": "Time Series & Forecasting",
+      "purpose": "Box-Cox-autoregressive-trend-seasonal"
+    },
+    {
+      "name": "Card Forecaster",
+      "category": "Time Series & Forecasting",
+      "purpose": "Channel-aligned dual transformer forecasting"
+    },
+    {
+      "name": "Cluster Reconciliation",
+      "category": "Time Series & Forecasting",
+      "purpose": "Cluster-based coherent combination"
+    },
+    {
+      "name": "Combination Forecast Median",
+      "category": "Time Series & Forecasting",
+      "purpose": "Robust forecast-ensemble median"
+    },
+    {
+      "name": "Convergent Cross Mapping",
+      "category": "Time Series & Forecasting",
+      "purpose": "Nonlinear-causality state-space test"
+    },
+    {
+      "name": "CycleNet",
+      "category": "Time Series & Forecasting",
+      "purpose": "Residual-cycle forecasting"
+    },
+    {
+      "name": "DeepAR",
+      "category": "Time Series & Forecasting",
+      "purpose": "Autoregressive-RNN probabilistic forecasting"
+    },
+    {
+      "name": "DeepState",
+      "category": "Time Series & Forecasting",
+      "purpose": "State-space RNN forecasting"
+    },
+    {
+      "name": "DeepSurv",
+      "category": "Time Series & Forecasting",
+      "purpose": "Deep Cox-proportional-hazards"
+    },
+    {
+      "name": "DiffTime",
+      "category": "Time Series & Forecasting",
+      "purpose": "Diffusion-probabilistic time-series generation"
+    },
+    {
+      "name": "DLinear Forecaster",
+      "category": "Time Series & Forecasting",
+      "purpose": "Linear-decomposition forecasting"
+    },
+    {
+      "name": "Durbin-Watson Test",
+      "category": "Time Series & Forecasting",
+      "purpose": "Autocorrelation diagnostics"
+    },
+    {
+      "name": "Dynamic Factor Model",
+      "category": "Time Series & Forecasting",
+      "purpose": "Latent-factor macro forecasting"
+    },
+    {
+      "name": "Dynamic Harmonic Regression",
+      "category": "Time Series & Forecasting",
+      "purpose": "Harmonic-covariate dynamic regression"
+    },
+    {
+      "name": "Ensemble EMD",
+      "category": "Time Series & Forecasting",
+      "purpose": "Noise-assisted EMD"
+    },
+    {
+      "name": "ES-RNN",
+      "category": "Time Series & Forecasting",
+      "purpose": "Exponential-smoothing-hybrid RNN"
+    },
+    {
+      "name": "FEDformer Forecaster",
+      "category": "Time Series & Forecasting",
+      "purpose": "Frequency-enhanced decomposition forecasting"
+    },
+    {
+      "name": "FITS",
+      "category": "Time Series & Forecasting",
+      "purpose": "Frequency-interpolation time-series scaling"
+    },
+    {
+      "name": "GARCH Model",
+      "category": "Time Series & Forecasting",
+      "purpose": "Generalized-ARCH volatility forecasting"
+    },
+    {
+      "name": "GJR-GARCH",
+      "category": "Time Series & Forecasting",
+      "purpose": "Asymmetric GARCH"
+    },
+    {
+      "name": "Granite-TS",
+      "category": "Time Series & Forecasting",
+      "purpose": "IBM-instructable time-series model"
+    },
+    {
+      "name": "HAR-RV",
+      "category": "Time Series & Forecasting",
+      "purpose": "Heterogeneous-autoregressive realized-volatility"
+    },
+    {
+      "name": "Holt-Winters",
+      "category": "Time Series & Forecasting",
+      "purpose": "Trend-seasonal exponential smoothing"
+    },
+    {
+      "name": "iTransformer",
+      "category": "Time Series & Forecasting",
+      "purpose": "Inverted-dimension transformer forecasting"
+    },
+    {
+      "name": "Lag-Llama",
+      "category": "Time Series & Forecasting",
+      "purpose": "Lag-based-LLM foundation forecaster"
+    },
+    {
+      "name": "MA",
+      "category": "Time Series & Forecasting",
+      "purpose": "Moving-average forecasting"
+    },
+    {
+      "name": "MQ-RNN",
+      "category": "Time Series & Forecasting",
+      "purpose": "Multi-horizon-quantile RNN forecasting"
+    },
+    {
+      "name": "Multi-Task Survival",
+      "category": "Time Series & Forecasting",
+      "purpose": "Multi-risk survival modeling"
+    },
+    {
+      "name": "Multivariate SSA",
+      "category": "Time Series & Forecasting",
+      "purpose": "Multichannel SSA forecasting"
+    },
+    {
+      "name": "N-BEATS-G",
+      "category": "Time Series & Forecasting",
+      "purpose": "Generic-N-BEATS"
+    },
+    {
+      "name": "Neural Prophet",
+      "category": "Time Series & Forecasting",
+      "purpose": "Neural-network-enhanced Prophet"
+    },
+    {
+      "name": "NLinear Forecaster",
+      "category": "Time Series & Forecasting",
+      "purpose": "Affine-normalized linear forecasting"
+    },
+    {
+      "name": "Nowcasting MF-VAR",
+      "category": "Time Series & Forecasting",
+      "purpose": "Mixed-frequency VAR nowcasting"
+    },
+    {
+      "name": "OLS Reconciliation",
+      "category": "Time Series & Forecasting",
+      "purpose": "Ordinary-least-squares coherent combination"
+    },
+    {
+      "name": "OneNet",
+      "category": "Time Series & Forecasting",
+      "purpose": "One-network-LLM-signal fusion"
+    },
+    {
+      "name": "PC-Hazard",
+      "category": "Time Series & Forecasting",
+      "purpose": "Piecewise-constant-hazard survival"
+    },
+    {
+      "name": "Point-Process Hawkes",
+      "category": "Time Series & Forecasting",
+      "purpose": "Self-exciting event-process modeling"
+    },
+    {
+      "name": "Point-Process Transformer",
+      "category": "Time Series & Forecasting",
+      "purpose": "Transformer-event-intensity modeling"
+    },
+    {
+      "name": "PromptCast",
+      "category": "Time Series & Forecasting",
+      "purpose": "Prompt-based time-series forecasting"
+    },
+    {
+      "name": "PSA-GAN",
+      "category": "Time Series & Forecasting",
+      "purpose": "Probabilistic-spectral-attention time-series GAN"
+    },
+    {
+      "name": "QuantGAN",
+      "category": "Time Series & Forecasting",
+      "purpose": "Quantile-GAN time-series generation"
+    },
+    {
+      "name": "RCF-GAN",
+      "category": "Time Series & Forecasting",
+      "purpose": "Residual-CNN+flow GAN generation"
+    },
+    {
+      "name": "Recurrence-Quantification Analysis",
+      "category": "Time Series & Forecasting",
+      "purpose": "Recurrence-structure time-series analysis"
+    },
+    {
+      "name": "RMTPP",
+      "category": "Time Series & Forecasting",
+      "purpose": "Recurrent-marked-temporal-point-process"
+    },
+    {
+      "name": "SARIMAX",
+      "category": "Time Series & Forecasting",
+      "purpose": "Exogenous-input SARIMA"
+    },
+    {
+      "name": "Seq2Seq Forecaster",
+      "category": "Time Series & Forecasting",
+      "purpose": "Encoder-decoder time-series forecasting"
+    },
+    {
+      "name": "STR",
+      "category": "Time Series & Forecasting",
+      "purpose": "Seasonal-trend-regression forecasting"
+    },
+    {
+      "name": "Survival Analysis Cox",
+      "category": "Time Series & Forecasting",
+      "purpose": "Proportional-hazards event-time modeling"
+    },
+    {
+      "name": "TFT",
+      "category": "Time Series & Forecasting",
+      "purpose": "Temporal-fusion-transformer forecasting"
+    },
+    {
+      "name": "Theta Method",
+      "category": "Time Series & Forecasting",
+      "purpose": "Decomposition-theta-line forecasting"
+    },
+    {
+      "name": "TimesFM",
+      "category": "Time Series & Forecasting",
+      "purpose": "Google-times-foundation model"
+    },
+    {
+      "name": "Top-Down Reconciliation",
+      "category": "Time Series & Forecasting",
+      "purpose": "Top-down hierarchical combination"
+    },
+    {
+      "name": "Transformer Forecaster",
+      "category": "Time Series & Forecasting",
+      "purpose": "Self-attention time-series forecasting"
+    },
+    {
+      "name": "Transformer Survival",
+      "category": "Time Series & Forecasting",
+      "purpose": "Self-attention time-to-event modeling"
+    },
+    {
+      "name": "TSB Teunter-Syntetos-Babai",
+      "category": "Time Series & Forecasting",
+      "purpose": "Improved-intermittent forecasting"
+    },
+    {
+      "name": "TSDiff",
+      "category": "Time Series & Forecasting",
+      "purpose": "Diffusion time-series imputation/forecasting"
+    },
+    {
+      "name": "TTM",
+      "category": "Time Series & Forecasting",
+      "purpose": "Tiny-time-mixer foundation model"
+    },
+    {
+      "name": "Tweedie Reconciliation",
+      "category": "Time Series & Forecasting",
+      "purpose": "Tweedie-loss coherent combination"
+    },
+    {
+      "name": "UniTime",
+      "category": "Time Series & Forecasting",
+      "purpose": "Language-reprogramming cross-domain forecasting"
+    },
+    {
+      "name": "Unobserved Components Model",
+      "category": "Time Series & Forecasting",
+      "purpose": "State-space component decomposition"
+    },
+    {
+      "name": "Variational Mode Decomposition",
+      "category": "Time Series & Forecasting",
+      "purpose": "Wiener-filter variational decomposition"
+    },
+    {
+      "name": "VARMAX",
+      "category": "Time Series & Forecasting",
+      "purpose": "Exogenous VARMA"
+    },
+    {
+      "name": "Wavelet Forecasting",
+      "category": "Time Series & Forecasting",
+      "purpose": "Multi-resolution wavelet forecasting"
+    },
+    {
+      "name": "Weibull-Time-To-Event",
+      "category": "Time Series & Forecasting",
+      "purpose": "Parametric-Weibull survival"
+    },
+    {
+      "name": "Affinity Clustering on Graphs",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Graph affinity propagation clustering"
+    },
+    {
+      "name": "Affinity Propagation",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Clustering by message passing of exemplars"
+    },
+    {
+      "name": "ARTMAP",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Supervised ART clustering/classification"
+    },
+    {
+      "name": "Balanced K-Means",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Equal-sized cluster assignment"
+    },
+    {
+      "name": "Bee Colony Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Honeybee-inspired clustering"
+    },
+    {
+      "name": "Benders Decomposition Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Optimization-based cluster assignment"
+    },
+    {
+      "name": "BIRCH",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Incremental CF-tree clustering for large data"
+    },
+    {
+      "name": "CLARA",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Sampling-based PAM for large data"
+    },
+    {
+      "name": "Clique Percolation Method",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "k-clique overlapping communities"
+    },
+    {
+      "name": "CNM Community Detection",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Greedy modularity optimization"
+    },
+    {
+      "name": "Co-association Ensemble Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Pairwise co-occurrence consensus"
+    },
+    {
+      "name": "Collapsed Gibbs for HDP",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Posterior sampling hierarchical topics"
+    },
+    {
+      "name": "COP-KMeans",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Constrained pairwise k-means"
+    },
+    {
+      "name": "Correlated Topic Model",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Logistic-normal topic clustering"
+    },
+    {
+      "name": "CSPA",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Cluster-based similarity partitioning"
+    },
+    {
+      "name": "DENCLUE",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Density-based clustering via influence functions"
+    },
+    {
+      "name": "DenStream",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Density micro-clusters for evolving streams"
+    },
+    {
+      "name": "DIANA",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Divisive analysis hierarchical clustering"
+    },
+    {
+      "name": "Dirichlet Process Mixture",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Nonparametric infinite mixture clustering"
+    },
+    {
+      "name": "Firefly Algorithm Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Attractiveness-based clustering search"
+    },
+    {
+      "name": "Flower Pollination Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Biologically inspired clustering"
+    },
+    {
+      "name": "Fuzzy C-Means",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Soft-membership clustering"
+    },
+    {
+      "name": "Gaussian Mixture Model",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Soft clustering via Gaussian components"
+    },
+    {
+      "name": "Gustafson-Kessel Algorithm",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Fuzzy clustering with adaptive cluster shapes"
+    },
+    {
+      "name": "Harmony Search Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Music-inspired clustering optimization"
+    },
+    {
+      "name": "Hierarchical Dirichlet Process",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Nested nonparametric topic clustering"
+    },
+    {
+      "name": "HPStream",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Projected stream clustering"
+    },
+    {
+      "name": "Infomap",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Minimum-description-length community detection"
+    },
+    {
+      "name": "IT2 Fuzzy C-Means",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Interval type-2 fuzzy clustering"
+    },
+    {
+      "name": "K-Means",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Partitions data into k spherical clusters"
+    },
+    {
+      "name": "K-Modes",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "K-means for categorical data"
+    },
+    {
+      "name": "Kernel K-Means",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "K-means in kernel feature space"
+    },
+    {
+      "name": "Kernel PCA Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Clustering in kernel PCA space"
+    },
+    {
+      "name": "Kernighan-Lin Partitioning",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Iterative graph bisection refinement"
+    },
+    {
+      "name": "Latent Dirichlet Allocation Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Topic-clustering via generative model"
+    },
+    {
+      "name": "LDA via Collapsed Gibbs",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Topic clustering sampling inference"
+    },
+    {
+      "name": "Louvain Method",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Modularity-optimizing graph communities"
+    },
+    {
+      "name": "MAFIA",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Adaptive grid subspace clustering"
+    },
+    {
+      "name": "MCLA",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Meta-clustering ensemble algorithm"
+    },
+    {
+      "name": "Mean Shift",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Mode-seeking clustering via density gradients"
+    },
+    {
+      "name": "Mean Shift with Flat Kernel",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Uniform-window mode seeking"
+    },
+    {
+      "name": "Mini-Batch K-Means",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Scalable k-means on mini-batches"
+    },
+    {
+      "name": "Mixed Membership Stochastic Blockmodel",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Overlapping network communities"
+    },
+    {
+      "name": "Mode Seeking via Median Shift",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Median-based mode seeking"
+    },
+    {
+      "name": "Mountain Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Grid-density estimate clustering"
+    },
+    {
+      "name": "Neural Gas",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Competitive Hebbian clustering"
+    },
+    {
+      "name": "Noise Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Outlier-absorbing fuzzy clustering"
+    },
+    {
+      "name": "Online GMM",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Sequential mixture updates"
+    },
+    {
+      "name": "OPTICS",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Ordering points for hierarchical density clustering"
+    },
+    {
+      "name": "Particle Swarm Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Swarm-optimized clustering"
+    },
+    {
+      "name": "ROCK",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Robust hierarchical clustering for categorical data"
+    },
+    {
+      "name": "Self-Organizing Feature Map",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "SOM variant with neighborhood ordering"
+    },
+    {
+      "name": "Self-Organizing Map",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Topology-preserving neural clustering"
+    },
+    {
+      "name": "SEM Algorithm for GMM",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Expectation-maximization mixture fitting"
+    },
+    {
+      "name": "Shi-Malik Spectral Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Normalized-cut spectral segmentation"
+    },
+    {
+      "name": "SLINK",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Single-linkage hierarchical clustering"
+    },
+    {
+      "name": "SOM with Batch Training",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Batch-mode SOM clustering"
+    },
+    {
+      "name": "Spectral Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Clustering via eigenvectors of similarity graph"
+    },
+    {
+      "name": "Stick-Breaking Process Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Truncated DP mixture clustering"
+    },
+    {
+      "name": "Stochastic EM",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Monte-Carlo EM for mixtures"
+    },
+    {
+      "name": "Streaming K-Means",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "One-pass clustering for data streams"
+    },
+    {
+      "name": "SUBCLU",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Density-based subspace clustering"
+    },
+    {
+      "name": "Tabu Search Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Memory-guided clustering optimization"
+    },
+    {
+      "name": "Tight Clustering",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Resampled stable cluster extraction"
+    },
+    {
+      "name": "Variational EM for Mixtures",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Variational Bayes mixture clustering"
+    },
+    {
+      "name": "Walktrap",
+      "category": "Unsupervised Learning - Clustering",
+      "purpose": "Random-walk based community detection"
+    }
+  ]
+}
